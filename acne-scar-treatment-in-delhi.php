@@ -524,9 +524,9 @@
           </div>
           
           <div class="mt-5 fade-up">
-            <div class="position-relative overflow-hidden rounded-4 shadow-lg mt-4" style="min-height: 470px;">
+            <div class="position-relative overflow-hidden rounded-4 shadow-lg mt-4" style="min-height: 470px; background-color: #1B2A4A;">
               <!-- Background Image -->
-              <img src="images/acne.webp" alt="Consultation" class="position-absolute w-100 h-100" style="object-fit: cover; filter: brightness(0.65); top:0; left:0; z-index:0;">
+              <img src="images/acne.webp" alt="Consultation" class="position-absolute w-100 h-100" style="object-fit: cover; filter: brightness(0.65); top:0; left:0; z-index:0;" onerror="this.style.display='none';">
               
               <!-- Content Overlay -->
               <div class="position-relative z-index-2 d-flex flex-column justify-content-center h-100 p-5" style="max-width: 800px; min-height: 470px;">

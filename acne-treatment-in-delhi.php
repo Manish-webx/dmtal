@@ -421,13 +421,11 @@
           </div>
 
           <div class="mt-5 fade-up">
-            <div class="position-relative overflow-hidden rounded-4 shadow-lg mt-4" style="min-height: 470px;">
-              <!-- Background Image -->
-              <img src="images/Acne-treatment.webp" alt="Consultation" class="position-absolute w-100 h-100"
-                style="object-fit: cover; filter: brightness(0.65); top:0; left:0; z-index:0;">
+            <div class="position-relative overflow-hidden rounded-4 shadow-lg mt-4"
+              style="min-height: 470px; background-color: #1B2A4A; background-image: linear-gradient(135deg, rgba(27, 42, 74, 0.88) 0%, rgba(17, 26, 46, 0.94) 100%), url('images/acne-treatment.webp'); background-size: cover; background-position: center;">
 
               <!-- Content Overlay -->
-              <div class="position-relative z-index-2 d-flex flex-column justify-content-center h-100 p-5"
+              <div class="position-relative z-index-2 d-flex flex-column justify-content-center h-100 p-4 p-md-5"
                 style="max-width: 800px; min-height: 470px;">
 
                 <div class="d-flex align-items-center mb-3">
@@ -438,13 +436,13 @@
                 </div>
 
                 <h4 class="fw-bold text-white mb-4"
-                  style="font-family: var(--dt-font-display); font-size: clamp(2.5rem, 4vw, 3.5rem); line-height: 1.15;">
+                  style="font-family: var(--dt-font-display); font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1.2;">
                   Book Your Permanent Acne Treatment Consultation in Delhi<br>
-                  <span style="font-style: italic; font-weight: 500; font-size: 70%;">DermaTales, Patel Nagar</span>
+                  <span style="font-style: italic; font-weight: 500; font-size: 70%; color: var(--dt-champagne-light);">DermaTales, Patel Nagar</span>
                 </h4>
 
                 <p class="mb-4"
-                  style="color: rgba(255,255,255,0.95); font-size: 1.1rem; line-height: 1.6; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">
+                  style="color: rgba(255,255,255,0.92); font-size: 1.05rem; line-height: 1.7; text-shadow: 0 2px 10px rgba(0,0,0,0.3);">
                   If your acne has not responded to over the counter products, or you suspect a hormonal or adult acne
                   pattern that needs a different approach, a proper consultation can identify what is actually driving
                   your breakouts. <a href="https://www.dermatales.com/book-appointment"
@@ -455,14 +453,14 @@
 
                 <div class="d-flex flex-wrap gap-3 mt-2">
                   <a href="https://wa.me/919560015155"
-                    class="btn text-white rounded-pill px-4 py-3 fw-semibold border-0 transition-all shadow-sm"
+                    class="btn text-white rounded-pill px-4 py-3 fw-semibold border-0 transition-all shadow-sm d-inline-flex align-items-center"
                     style="background-color: #9C3352; font-size: 1rem;">
-                    Chat on WhatsApp
+                    <i class="bi bi-whatsapp me-2 fs-5"></i> Chat on WhatsApp
                   </a>
                   <a href="tel:+919560015155"
-                    class="btn text-white rounded-pill px-4 py-3 fw-semibold transition-all shadow-sm"
-                    style="border: 1.5px solid rgba(255,255,255,0.7); background: rgba(0,0,0,0.2); font-size: 1rem;">
-                    Call +91 95600 15155
+                    class="btn text-white rounded-pill px-4 py-3 fw-semibold transition-all shadow-sm d-inline-flex align-items-center"
+                    style="border: 1.5px solid rgba(255,255,255,0.7); background: rgba(0,0,0,0.25); font-size: 1rem;">
+                    <i class="bi bi-telephone-fill me-2"></i> Call +91 95600 15155
                   </a>
                 </div>
 
