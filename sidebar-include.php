@@ -3,7 +3,10 @@
     <form action="mail1.php" method="post" class="condensed-form">
         <div class="mb-3">
             <label class="form-label">Full Name *</label>
-            <input type="text" name="name" class="form-control" id="formName" placeholder="Your name" required>
+            <input type="text" name="name" class="form-control" id="formName" placeholder="Your name" required
+                pattern="[A-Za-z\s.'-]{2,50}" minlength="2" maxlength="50"
+                title="Name should only contain letters and spaces (min 2 characters)"
+                autocomplete="name">
         </div>
         <?php
         $actual_link = "https://" . $_SERVER['HTTP_HOST'] . $_SERVER['REQUEST_URI'];
@@ -11,7 +14,10 @@
         <input type="text" name="url" value="<?php echo $actual_link; ?>" hidden>
         <div class="mb-3">
             <label class="form-label">Phone Number *</label>
-            <input type="tel" name="phone" class="form-control" id="formPhone" placeholder="+91 XXXXX XXXXX" required>
+            <input type="tel" name="phone" class="form-control" id="formPhone" placeholder="10-digit mobile number" required
+                pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric"
+                title="Please enter a valid 10-digit phone number"
+                autocomplete="tel">
         </div>
         <div class="mb-3">
             <label class="form-label">Location</label>

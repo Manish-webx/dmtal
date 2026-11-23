@@ -240,6 +240,178 @@ function initPage() {
 
   initUrlBlocker();
 
+  // ---- Strict Form Validation: Name (Text Only) & Phone (10 Digits Only) ----
+  function initFormInputValidation() {
+    function getFieldFeedback(field) {
+      var parent = field.closest('.mb-3') || field.closest('.mb-4') || field.closest('.col-sm-6') || field.closest('.col-md-6') || field.parentNode;
+      var feedback = parent ? parent.querySelector('.field-validation-msg') : null;
+      if (!feedback && parent) {
+        feedback = document.createElement('div');
+        feedback.className = 'field-validation-msg invalid-feedback d-block';
+        feedback.style.display = 'none';
+        feedback.style.fontSize = '0.82rem';
+        feedback.style.marginTop = '0.35rem';
+        field.parentNode.appendChild(feedback);
+      }
+      return feedback;
+    }
+
+    function showFieldFeedback(field, message) {
+      field.classList.add('is-invalid');
+      field.classList.remove('is-valid');
+      var feedback = getFieldFeedback(field);
+      if (feedback) {
+        feedback.innerHTML = '<i class="bi bi-exclamation-circle-fill me-1"></i> ' + message;
+        feedback.style.display = 'block';
+      }
+    }
+
+    function hideFieldFeedback(field) {
+      field.classList.remove('is-invalid');
+      var feedback = getFieldFeedback(field);
+      if (feedback) {
+        feedback.style.display = 'none';
+      }
+    }
+
+    // 1. Name Fields: ONLY accept letters, spaces, dots, hyphens, and apostrophes
+    var nameFields = document.querySelectorAll('input[name="name"], #formName');
+    nameFields.forEach(function (field) {
+      // Keypress: Block numbers and symbols from being typed
+      field.addEventListener('keypress', function (e) {
+        if (!/[a-zA-Z\s.'-]/.test(e.key) && !e.ctrlKey && !e.metaKey && e.key.length === 1) {
+          e.preventDefault();
+          showFieldFeedback(field, 'Name can only contain letters and spaces.');
+        }
+      });
+
+      // Input: Clean non-letter characters in real-time
+      field.addEventListener('input', function () {
+        var original = this.value;
+        var cleaned = original.replace(/[^a-zA-Z\s.'-]/g, '');
+        if (original !== cleaned) {
+          var cursorPos = this.selectionStart;
+          this.value = cleaned;
+          if (cursorPos !== null) {
+            this.setSelectionRange(Math.max(0, cursorPos - 1), Math.max(0, cursorPos - 1));
+          }
+          showFieldFeedback(this, 'Numbers and special symbols are not allowed in name.');
+        } else {
+          hideFieldFeedback(this);
+        }
+      });
+
+      // Paste: Clean pasted text immediately
+      field.addEventListener('paste', function (e) {
+        var clipboardData = e.clipboardData || window.clipboardData;
+        if (!clipboardData) return;
+        var pasted = clipboardData.getData('text') || '';
+        if (/[^a-zA-Z\s.'-]/.test(pasted)) {
+          e.preventDefault();
+          var cleaned = pasted.replace(/[^a-zA-Z\s.'-]/g, '');
+          var start = this.selectionStart;
+          var end = this.selectionEnd;
+          this.value = this.value.substring(0, start) + cleaned + this.value.substring(end);
+          this.selectionStart = this.selectionEnd = start + cleaned.length;
+          showFieldFeedback(this, 'Numbers and symbols were removed from pasted text.');
+        }
+      });
+
+      field.addEventListener('blur', function () {
+        if (this.value.trim().length > 0 && this.value.trim().length < 2) {
+          showFieldFeedback(this, 'Name must be at least 2 characters long.');
+        } else {
+          hideFieldFeedback(this);
+        }
+      });
+    });
+
+    // 2. Phone Fields: ONLY numbers, min and max 10 digits
+    var phoneFields = document.querySelectorAll('input[name="phone"], #formPhone, input[type="tel"]');
+    phoneFields.forEach(function (field) {
+      // Keypress: Block non-digits, and block if 10 digits reached
+      field.addEventListener('keypress', function (e) {
+        if (!/\d/.test(e.key) && !e.ctrlKey && !e.metaKey && e.key.length === 1) {
+          e.preventDefault();
+          showFieldFeedback(field, 'Phone number can only contain numbers (0-9).');
+        } else if (this.value.length >= 10 && this.selectionStart === this.selectionEnd && !e.ctrlKey && !e.metaKey && e.key.length === 1) {
+          e.preventDefault();
+          showFieldFeedback(field, 'Phone number cannot exceed 10 digits.');
+        }
+      });
+
+      // Input: Clean non-digits and cap at 10 digits in real-time
+      field.addEventListener('input', function () {
+        var original = this.value;
+        var cleaned = original.replace(/\D/g, '');
+        if (cleaned.length > 10) {
+          cleaned = cleaned.slice(0, 10);
+        }
+        if (original !== cleaned) {
+          this.value = cleaned;
+          showFieldFeedback(this, 'Only numbers are allowed (exactly 10 digits).');
+        } else if (cleaned.length > 0 && cleaned.length < 10) {
+          showFieldFeedback(this, 'Phone number must be 10 digits (' + (10 - cleaned.length) + ' more needed).');
+        } else {
+          hideFieldFeedback(this);
+        }
+      });
+
+      // Paste: Extract only first 10 digits from pasted text
+      field.addEventListener('paste', function (e) {
+        var clipboardData = e.clipboardData || window.clipboardData;
+        if (!clipboardData) return;
+        var pasted = clipboardData.getData('text') || '';
+        e.preventDefault();
+        var digits = pasted.replace(/\D/g, '').slice(0, 10);
+        this.value = digits;
+        this.dispatchEvent(new Event('input'));
+      });
+
+      field.addEventListener('blur', function () {
+        var digits = this.value.replace(/\D/g, '');
+        if (digits.length > 0 && digits.length !== 10) {
+          showFieldFeedback(this, 'Phone number must be exactly 10 digits.');
+        } else {
+          hideFieldFeedback(this);
+        }
+      });
+    });
+
+    // 3. Form Submit Validation for ALL forms
+    var allForms = document.querySelectorAll('form');
+    allForms.forEach(function (form) {
+      form.addEventListener('submit', function (e) {
+        var nameInput = form.querySelector('input[name="name"], #formName');
+        if (nameInput) {
+          var nameVal = nameInput.value.trim();
+          if (nameVal.length < 2 || /[^a-zA-Z\s.'-]/.test(nameVal)) {
+            e.preventDefault();
+            nameInput.classList.add('is-invalid');
+            showFieldFeedback(nameInput, 'Please enter a valid name (letters and spaces only).');
+            nameInput.focus();
+            return false;
+          }
+        }
+
+        var phoneInput = form.querySelector('input[name="phone"], #formPhone, input[type="tel"]');
+        if (phoneInput) {
+          var phoneDigits = phoneInput.value.replace(/\D/g, '');
+          if (phoneDigits.length !== 10) {
+            e.preventDefault();
+            phoneInput.classList.add('is-invalid');
+            showFieldFeedback(phoneInput, 'Please enter a valid 10-digit phone number.');
+            phoneInput.focus();
+            return false;
+          }
+          phoneInput.value = phoneDigits; // Ensure clean 10-digit number is sent
+        }
+      });
+    });
+  }
+
+  initFormInputValidation();
+
 
 
   // ---- Featured In: Duplicate logos for infinite scroll ----

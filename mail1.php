@@ -8,13 +8,33 @@ require 'PHPMailer/SMTP.php';
 require 'PHPMailer/Exception.php';
 
 // Form Data
-$name = $_POST['name'] ?? '';
-$phone = $_POST['phone'] ?? '';
-$email = $_POST['email'] ?? '';
-$location = $_POST['location'] ?? '';
-$date = $_POST['date'] ?? '';
-$url = $_POST['url'] ?? '';
-$message = $_POST['message'] ?? '';
+$name = trim($_POST['name'] ?? '');
+$phone = trim($_POST['phone'] ?? '');
+$email = trim($_POST['email'] ?? '');
+$location = trim($_POST['location'] ?? '');
+$date = trim($_POST['date'] ?? '');
+$url = trim($_POST['url'] ?? '');
+$message = trim($_POST['message'] ?? '');
+
+// Server-side validation: Name must only contain text (letters and spaces, min 2 chars)
+if (empty($name) || !preg_match("/^[a-zA-Z\s.'-]{2,60}$/", $name)) {
+    echo "<script>
+        alert('Please enter a valid name containing only letters and spaces.');
+        window.history.back();
+    </script>";
+    exit();
+}
+
+// Server-side validation: Phone must be only numbers, exactly 10 digits
+$cleanPhone = preg_replace('/\D/', '', $phone);
+if (strlen($cleanPhone) !== 10) {
+    echo "<script>
+        alert('Please enter a valid 10-digit phone number.');
+        window.history.back();
+    </script>";
+    exit();
+}
+$phone = $cleanPhone;
 
 // Server-side validation: Disallow links & URLs in the message field
 $urlPattern = '/(?:[a-zA-Z]+:\/\/|www\.)[^\s]*|(?<!@)\b[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*\.(?:com|org|net|in|co|io|ai|biz|info|xyz|me|online|site|tech|store|app|dev|cloud|pro|link|top|vip|icu|live|click|mobi|ly|gl|be|tv|to|cc|edu|gov)\b(?:\/[^\s]*)?/i';

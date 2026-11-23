@@ -66,7 +66,10 @@
                   <div class="mb-4">
                     <label class="form-label-lux">FULL NAME</label>
                     <input type="text" name="name" class="form-control form-control-lux" id="formName"
-                      placeholder="Enter your name" required>
+                      placeholder="Enter your name" required
+                      pattern="[A-Za-z\s.'-]{2,50}" minlength="2" maxlength="50"
+                      title="Name should only contain letters and spaces (min 2 characters)"
+                      autocomplete="name">
                   </div>
                 </div>
                 <?php
@@ -77,7 +80,10 @@
                   <div class="mb-4">
                     <label class="form-label-lux">PHONE NUMBER</label>
                     <input type="tel" name="phone" class="form-control form-control-lux" id="formPhone"
-                      placeholder="+91 00000 00000" required>
+                      placeholder="10-digit mobile number" required
+                      pattern="[0-9]{10}" minlength="10" maxlength="10" inputmode="numeric"
+                      title="Please enter a valid 10-digit phone number"
+                      autocomplete="tel">
                   </div>
                 </div>
                 <div class="col-md-12">
