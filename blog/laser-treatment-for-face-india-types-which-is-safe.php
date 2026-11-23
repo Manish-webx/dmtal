@@ -779,9 +779,6 @@ $page_title = "Laser Treatment for Face in India: Which One? | DermaTales";
               <i class="bi bi-patch-check-fill text-gold"></i> MBBS, MD (Dermatology), Fellowship in Cosmetology
             </span>
             <span class="hero-meta-pill">
-              <i class="bi bi-calendar3 text-gold"></i> Last reviewed: November 21, 2026 | Next review: November 2027
-            </span>
-            <span class="hero-meta-pill">
               <i class="bi bi-clock-history text-gold"></i> 7 min read
             </span>
           </div>
