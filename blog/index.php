@@ -181,6 +181,29 @@ $page_title = "Blog | DermaTales";
     <div class="container-xl">
       <div class="row g-5 justify-content-center">
 
+        <!-- Blog Card: Laser Hair Removal Cost in Gurgaon and Delhi (2026): Area Wise Prices, Sessions and What Indian Skin Really Needs -->
+        <div class="col-lg-4 col-md-6 fade-up">
+          <div class="card h-100 blog-card-premium">
+            <div class="blog-card-img-wrap">
+              <img src="blog-thumb/laser-hair-removal-cost-gurgaon-delhi-2026-area-wise-prices-dermatales.webp" class="card-img-top"
+                alt="Laser Hair Removal Cost in Gurgaon and Delhi (2026): Area Wise Prices, Sessions and What Indian Skin Really Needs">
+            </div>
+            <div class="card-body p-4 pb-2">
+              <div class="blog-card-meta">
+                <span><i class="bi bi-calendar3"></i> Nov 25, 2026</span>
+                <span><i class="bi bi-person-circle"></i> Dr. Pooja Varshney</span>
+              </div>
+              <h3 class="blog-card-title"><a
+                  href="blog/laser-hair-removal-cost-indian-skin-gurgaon"
+                  class="text-decoration-none text-charcoal">Laser Hair Removal Cost in Gurgaon and Delhi (2026): Area Wise Prices, Sessions and What Indian Skin Really Needs</a></h3>
+              <p class="card-text text-muted">Area wise laser hair removal prices at DermaTales Gurgaon and Delhi, sessions needed, which laser is safe for Indian skin, men's pricing and PCOS hair explained.</p>
+              <a href="blog/laser-hair-removal-cost-indian-skin-gurgaon"
+                class="btn-read-more">Read
+                Article <i class="bi bi-arrow-right-short"></i></a>
+            </div>
+          </div>
+        </div>
+
         <!-- Blog Card: Laser Treatment for the Face in India: Which Laser Treats Which Problem, and Which Ones Are Risky for Indian Skin -->
         <div class="col-lg-4 col-md-6 fade-up">
           <div class="card h-100 blog-card-premium">
