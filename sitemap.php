@@ -19,12 +19,13 @@ $exclude_files = [
     'sitemap.php'
 ];
 
-$files = array_merge(glob(__DIR__ . '/*.php'), glob(__DIR__ . '/blog/*.php'));
+$files = array_merge(glob(__DIR__ . '/*.php'), glob(__DIR__ . '/blog/*.php'), glob(__DIR__ . '/lp/*/*.php'));
 $urls = [];
 
 foreach ($files as $filepath) {
     $filename = basename($filepath);
     $is_blog = (strpos($filepath, 'blog' . DIRECTORY_SEPARATOR) !== false || strpos($filepath, 'blog/') !== false);
+    $is_lp = (strpos($filepath, 'lp' . DIRECTORY_SEPARATOR) !== false || strpos($filepath, 'lp/') !== false);
     
     // Skip excluded files or hidden/partial files starting with underscore/dot
     if (in_array($filename, $exclude_files) || strpos($filename, '_') === 0 || strpos($filename, '.') === 0) {
@@ -43,6 +44,10 @@ foreach ($files as $filepath) {
     if ($is_blog) {
         $slug = ($filename === 'index.php') ? 'blog/' : 'blog/' . preg_replace('/\.php$/', '', $filename);
         $priority = ($filename === 'index.php') ? '0.90' : '0.70';
+    } elseif ($is_lp) {
+        $subfolder = basename(dirname($filepath));
+        $slug = ($filename === 'index.php') ? 'lp/' . $subfolder . '/' : 'lp/' . $subfolder . '/' . preg_replace('/\.php$/', '', $filename);
+        $priority = '0.85';
     } else {
         $slug = ($filename === 'index.php') ? '' : preg_replace('/\.php$/', '', $filename);
         $priority = ($filename === 'index.php') ? '1.00' : '0.80';
