@@ -265,7 +265,7 @@
             </p>
             <div class="p-4 bg-gold rounded-4 text-center mt-4">
               <h4 class="h5 fw-bold text-dark">Ready for non-surgical face lifting? Book your Thread Lift consultation today.</h4>
-              <p class="mb-3 text-dark">Call / WhatsApp: <a href="https://wa.me/919560015155" class="fw-bold text-dark">+91 95600 15155</a> | Dermatales, Patel Nagar, New Delhi</p>
+              <p class="mb-3 text-dark">Call / WhatsApp: <a href="https://wa.me/919560015155" class="fw-bold text-dark">+91 95600 15155</a> | DermaTales, Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</p>
               <a href="https://wa.me/919560015155" class="btn btn-dark rounded-pill px-4 py-2">Contact Us</a>
             </div>
           </div>

@@ -609,7 +609,7 @@
               Don't let pattern hair loss progress while you wait and watch. Get a real diagnosis and an honest treatment plan from a dermatologist recognised for her hair restoration expertise.
             </p>
             <div class="d-flex flex-wrap justify-content-center gap-4 text-start small mb-4 mx-auto text-white-50" style="max-width: 700px;">
-              <div><strong class="text-white">📍 Delhi Clinic:</strong> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi</div>
+              <div><strong class="text-white">📍 Delhi Clinic:</strong> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</div>
               <div><strong class="text-white">📍 Gurugram Clinic:</strong> 694, Sector 31, Gurugram</div>
               <div><strong class="text-white">📞 Call (Delhi):</strong> <a href="tel:+918700530623" class="text-gold text-decoration-none">+91-8700530623</a></div>
               <div><strong class="text-white">📞 Call (Gurugram):</strong> <a href="tel:+919560015155" class="text-gold text-decoration-none">+91-9560015155</a></div>

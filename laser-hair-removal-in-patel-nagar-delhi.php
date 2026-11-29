@@ -794,7 +794,7 @@
               </div>
             </div>
             <div class="p-4 bg-light rounded-4 mt-4">
-              <p class="mb-2"><strong>Address:</strong> Dermatales, Patel Nagar, New Delhi</p>
+              <p class="mb-2"><strong>Address:</strong> DermaTales, Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</p>
               <p class="mb-2"><strong>Clinic Hours:</strong> Monday to Saturday: 10:00 AM – 7:00 PM | Sunday: By
                 Appointment</p>
               <p class="mb-0"><strong>How to reach:</strong> Nearest metro — Rajendra Place (Blue Line), approximately

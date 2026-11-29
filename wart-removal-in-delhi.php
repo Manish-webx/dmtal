@@ -1780,7 +1780,7 @@
               </p>
               <div class="clinic-address-text mb-4">
                 <div><i class="bi bi-geo-alt-fill text-gold me-2"></i><strong>Clinic Address:</strong> Back Side, 25/4,
-                  Block 25, East Patel Nagar, New Delhi 110008</div>
+                  Block 25, East Patel Nagar, New Delhi, 110008</div>
                 <div class="mt-1"><i class="bi bi-clock-fill text-gold me-2"></i><strong>Timings:</strong>
                   Monday–Saturday, 11 AM–8 PM</div>
               </div>

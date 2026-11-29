@@ -873,7 +873,7 @@
             </div>
             <div class="mt-4 pt-3 border-top border-secondary clinic-address-text">
               <p class="mb-1 text-white"><strong>Gurgaon Clinic:</strong> 694, Sector 31, Gurugram, Haryana 122001</p>
-              <p class="mb-0 text-white"><strong>Delhi Clinic:</strong> DermaTales, Patel Nagar, Delhi (Explore <a href="skin-clinic-in-patel-nagar" class="text-gold text-decoration-underline">Patel Nagar Clinic</a>)</p>
+              <p class="mb-0 text-white"><strong>Delhi Clinic:</strong> DermaTales, Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008 (Explore <a href="skin-clinic-in-patel-nagar" class="text-gold text-decoration-underline">Patel Nagar Clinic</a>)</p>
             </div>
           </div>
 

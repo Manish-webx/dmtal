@@ -1365,7 +1365,7 @@
                   <h3 class="h6 fw-bold text-charcoal mb-2"><i class="bi bi-geo-alt-fill text-gold me-2"></i>Delhi
                     (Patel Nagar) Clinic</h3>
                   <p class="small text-muted mb-2">
-                    Back Side, 25/4, Block 25, East Patel Nagar, New Delhi 110008
+                    Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008
                   </p>
                   <p class="small text-muted mb-3">
                     Conveniently located 3 minutes from Patel Nagar Metro Station, offering identical doctor-led filler

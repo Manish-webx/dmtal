@@ -1239,7 +1239,7 @@
                 <div class="location-box h-100">
                   <h4 class="h6 fw-bold text-charcoal mb-2"><i class="bi bi-geo-alt-fill text-gold me-2"></i>Delhi
                     (Patel Nagar) Clinic</h4>
-                  <p class="small text-muted mb-2">Patel Nagar, New Delhi</p>
+                  <p class="small text-muted mb-2">Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</p>
                   <p class="small text-muted mb-3">DermaTales also runs a clinic in Patel Nagar, Delhi, offering the
                     same Botox treatment protocol, products, and doctor-led care for patients based in Delhi.</p>
                   <a href="https://wa.me/919560015155" class="btn btn-whatsapp btn-sm rounded-pill px-3"><i

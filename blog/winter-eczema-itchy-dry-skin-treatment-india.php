@@ -1342,7 +1342,7 @@ $page_title = "Winter Eczema and Itchy Dry Skin: What Helps | DermaTales";
                   </div>
                   <div class="d-flex justify-content-center align-items-center gap-4 mt-4 flex-wrap text-white-50 small">
                     <span><i class="bi bi-geo-alt text-gold me-1"></i> Sector 31, Gurugram</span>
-                    <span><i class="bi bi-geo-alt text-gold me-1"></i> Patel Nagar, New Delhi</span>
+                    <span><i class="bi bi-geo-alt text-gold me-1"></i> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</span>
                   </div>
                 </div>
               </div>

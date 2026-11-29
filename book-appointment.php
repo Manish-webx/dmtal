@@ -195,7 +195,7 @@
                 <i class="bi bi-pin-map"></i>
                 <div class="studio-info-text">
                   <strong>West Delhi Clinic</strong><br>
-                  Patel Nagar, New Delhi 110008
+                  Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008
                 </div>
               </div>
               <div class="studio-info-row">

@@ -671,7 +671,7 @@
               Get a peel that's actually matched to your skin type and concern — assessed and performed under the supervision of a qualified MD Dermatologist.
             </p>
             <div class="row g-3 mb-4 text-charcoal small">
-              <div class="col-md-6"><strong>📍 Delhi Clinic:</strong> Patel Nagar, New Delhi</div>
+              <div class="col-md-6"><strong>📍 Delhi Clinic:</strong> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</div>
               <div class="col-md-6"><strong>📍 Gurugram Clinic:</strong> 694, Sector 31, Gurugram</div>
               <div class="col-md-6"><strong>📞 Call (Delhi):</strong> <a href="tel:+918700530623">+91-8700530623</a></div>
               <div class="col-md-6"><strong>📞 Call (Gurugram):</strong> <a href="tel:+919560015155">+91-9560015155</a></div>

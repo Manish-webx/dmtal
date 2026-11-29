@@ -112,7 +112,7 @@
         "name": "Where exactly is DermaTales skin clinic in East Patel Nagar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "DermaTales is located at Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, Delhi 110008, just 3 minutes' walk from Patel Nagar Metro Station (Blue Line)."
+          "text": "DermaTales is located at Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008, just 3 minutes' walk from Patel Nagar Metro Station (Blue Line)."
         }
       },
       {
@@ -804,14 +804,14 @@
           <span class="section-eyebrow">Visit Us</span>
           <h2 class="section-title">DermaTales Clinic New Delhi — Patel Nagar Branch</h2>
           <p class="section-lead mb-4">
-            DermaTales Clinic New Delhi's Patel Nagar branch is located at Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, Delhi 110008 — 3 minutes' walk from Patel Nagar Metro Station (Blue Line).
+            DermaTales Clinic New Delhi's Patel Nagar branch is located at Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008 — 3 minutes' walk from Patel Nagar Metro Station (Blue Line).
           </p>
           <div class="location-details">
             <div class="location-item d-flex gap-3 mb-3">
               <i class="bi bi-geo-alt-fill text-champagne fs-5"></i>
               <div>
                 <strong>Address</strong><br>
-                <span class="text-muted">Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, Delhi 110008</span>
+                <span class="text-muted">Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</span>
               </div>
             </div>
             <div class="location-item d-flex gap-3 mb-3">
@@ -876,7 +876,7 @@
               </h3>
               <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#patelNagarFAQ">
                 <div class="accordion-body faq-body">
-                  DermaTales is located at Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, Delhi 110008, just 3 minutes' walk from Patel Nagar Metro Station (Blue Line).
+                  DermaTales is located at Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008, just 3 minutes' walk from Patel Nagar Metro Station (Blue Line).
                 </div>
               </div>
             </div>

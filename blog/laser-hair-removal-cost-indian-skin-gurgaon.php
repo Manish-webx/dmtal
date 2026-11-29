@@ -1215,7 +1215,7 @@ $page_title = "Laser Hair Removal Cost in Gurgaon and Delhi (2026): Area Wise Pr
                     <div class="small fw-bold text-uppercase text-gold mb-1">Delhi Clinic</div>
                     <h3 class="h6 fw-bold text-charcoal mb-2">DermaTales Delhi</h3>
                     <p class="small text-muted mb-1"><i class="bi bi-geo-alt-fill text-gold me-1"></i> Back Side, 25/4,
-                      Block 25, East Patel Nagar, New Delhi 110008, about 3 minutes on foot from Patel Nagar Metro
+                      Block 25, East Patel Nagar, New Delhi, 110008, about 3 minutes on foot from Patel Nagar Metro
                       Station</p>
                     <p class="small text-muted mb-0"><i class="bi bi-clock text-gold me-1"></i> Monday to Saturday, 11
                       AM to 8 PM</p>

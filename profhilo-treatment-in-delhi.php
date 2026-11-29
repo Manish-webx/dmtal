@@ -1646,7 +1646,7 @@
                 <div class="location-box h-100">
                   <h4 class="h6 fw-bold text-charcoal mb-2"><i class="bi bi-geo-alt-fill text-gold me-2"></i>Delhi (Patel
                     Nagar) Clinic</h4>
-                  <p class="small text-muted mb-2">Patel Nagar, New Delhi 110008</p>
+                  <p class="small text-muted mb-2">Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</p>
                   <p class="small text-muted mb-3">Your primary destination for Profhilo treatment in Delhi, led in
                     person by Dr. Pooja Varshney.</p>
                   <a href="https://wa.me/919560015155" class="btn btn-whatsapp btn-sm rounded-pill px-3"><i

@@ -586,7 +586,7 @@
                   </tr>
                   <tr>
                     <td><strong>Clinic Location</strong></td>
-                    <td>Patel Nagar, New Delhi | Sector 31, Gurgaon | Mon–Sat 11AM–8PM</td>
+                    <td>Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008 | Sector 31, Gurgaon | Mon–Sat 11AM–8PM</td>
                   </tr>
                 </tbody>
               </table>

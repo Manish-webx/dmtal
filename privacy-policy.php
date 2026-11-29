@@ -102,7 +102,7 @@
             <li><strong>Registered Clinics:</strong>
               <ul>
                 <li><strong>Gurugram Clinic:</strong> Sector 31, Gurugram, Haryana, India</li>
-                <li><strong>Delhi Clinic:</strong> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi 110008, India</li>
+                <li><strong>Delhi Clinic:</strong> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008, India</li>
               </ul>
             </li>
             <li><strong>Website:</strong> <a href="https://www.dermatales.com">https://www.dermatales.com</a></li>
@@ -182,7 +182,7 @@
           <div class="p-4 bg-ivory rounded-4 border mb-4">
             <p class="mb-1"><strong>Grievance &amp; Data Protection Officer</strong></p>
             <p class="mb-1">DermaTales Clinic Management</p>
-            <p class="mb-1"><strong>Address:</strong> Sector 31, Gurugram, Haryana / Back Side 25/4, Block 25, East Patel Nagar, New Delhi 110008</p>
+            <p class="mb-1"><strong>Address:</strong> Sector 31, Gurugram, Haryana / Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</p>
             <p class="mb-1"><strong>Email:</strong> <a href="mailto:care@dermatales.com">care@dermatales.com</a></p>
             <p class="mb-0"><strong>Phone:</strong> +91 95600 15155 (Monday to Saturday, 10:00 AM – 7:00 PM)</p>
           </div>

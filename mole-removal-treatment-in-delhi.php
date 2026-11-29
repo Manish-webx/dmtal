@@ -1144,7 +1144,7 @@
                   <h3 class="h4 fw-bold text-charcoal mb-2">Dermatales – Delhi Clinic</h3>
                   <p class="text-muted small mb-2">
                     <i class="bi bi-pin-map-fill text-gold me-2"></i><strong>Address:</strong> Back Side, 25/4, Block
-                    25, East Patel Nagar, New Delhi, Delhi 110008
+                    25, East Patel Nagar, New Delhi, 110008
                   </p>
                   <p class="text-muted small mb-2">
                     <i class="bi bi-telephone-fill text-gold me-2"></i><strong>Phone:</strong> <a
@@ -1355,7 +1355,7 @@
               </p>
               <div class="clinic-address-text mb-4">
                 <div><i class="bi bi-geo-alt-fill text-gold me-2"></i><strong>Clinic Address:</strong> Back Side, 25/4,
-                  Block 25, East Patel Nagar, New Delhi 110008</div>
+                  Block 25, East Patel Nagar, New Delhi, 110008</div>
                 <div class="mt-1"><i class="bi bi-clock-fill text-gold me-2"></i><strong>Timings:</strong>
                   Monday–Saturday, 11 AM–8 PM</div>
               </div>

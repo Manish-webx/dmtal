@@ -878,7 +878,7 @@
                 <div class="clinic-loc-header">
                   <div class="clinic-loc-icon"><i class="bi bi-geo-alt-fill"></i></div>
                   <div>
-                    <h3 class="h6 fw-bold text-charcoal mb-0">Patel Nagar, New Delhi</h3>
+                    <h3 class="h6 fw-bold text-charcoal mb-0">Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</h3>
                     <span class="small text-gold fw-semibold">Delhi Clinic</span>
                   </div>
                 </div>
@@ -1164,7 +1164,7 @@
                 Consult with <strong>Dr. Pooja Varshney</strong> to identify the exact cause of your upper back fullness and explore safe, non-surgical body-contouring options across Delhi &amp; Gurgaon.
               </p>
               <div class="clinic-address-text mb-4">
-                <div><i class="bi bi-geo-alt-fill text-gold me-2"></i><strong>Delhi:</strong> Patel Nagar, New Delhi</div>
+                <div><i class="bi bi-geo-alt-fill text-gold me-2"></i><strong>Delhi:</strong> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</div>
                 <div class="mt-1"><i class="bi bi-geo-alt-fill text-gold me-2"></i><strong>Gurgaon:</strong> 694, Sector 31, Gurugram, Haryana</div>
               </div>
               <div class="d-flex justify-content-center gap-3 flex-wrap">

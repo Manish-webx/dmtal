@@ -1053,7 +1053,7 @@
               <div class="location-details">
                 <div class="location-detail-row">
                   <i class="bi bi-pin-map-fill"></i>
-                  <span>Patel Nagar, New Delhi</span>
+                  <span>Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</span>
                 </div>
                 <div class="location-detail-row">
                   <i class="bi bi-telephone-fill"></i>
