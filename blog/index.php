@@ -181,6 +181,29 @@ $page_title = "Blog | DermaTales";
     <div class="container-xl">
       <div class="row g-5 justify-content-center">
 
+        <!-- Blog Card: That Cream Your Chemist Gave You May Be a Steroid: What Topical Steroid Misuse Does to Indian Skin -->
+        <div class="col-lg-4 col-md-6 fade-up">
+          <div class="card h-100 blog-card-premium">
+            <div class="blog-card-img-wrap">
+              <img src="blog-thumb/topical-steroid-misuse-indian-skin-dermatales.webp" class="card-img-top"
+                alt="That Cream Your Chemist Gave You May Be a Steroid: What Topical Steroid Misuse Does to Indian Skin">
+            </div>
+            <div class="card-body p-4 pb-2">
+              <div class="blog-card-meta">
+                <span><i class="bi bi-calendar3"></i> Oct 29, 2026</span>
+                <span><i class="bi bi-person-circle"></i> Dr. Pooja Varshney</span>
+              </div>
+              <h3 class="blog-card-title"><a
+                  href="blog/topical-steroid-misuse-face-india"
+                  class="text-decoration-none text-charcoal">That Cream Your Chemist Gave You May Be a Steroid: What Topical Steroid Misuse Does to Indian Skin</a></h3>
+              <p class="card-text text-muted">Many chemist creams for pigmentation, acne and fairness contain steroids. A dermatologist explains the signs, why stopping suddenly backfires, and what to do.</p>
+              <a href="blog/topical-steroid-misuse-face-india"
+                class="btn-read-more">Read
+                Article <i class="bi bi-arrow-right-short"></i></a>
+            </div>
+          </div>
+        </div>
+
         <!-- Blog Card: Laser Hair Removal Cost in Gurgaon and Delhi (2026): Area Wise Prices, Sessions and What Indian Skin Really Needs -->
         <div class="col-lg-4 col-md-6 fade-up">
           <div class="card h-100 blog-card-premium">
