@@ -523,7 +523,7 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
             </span>
             <span class="hero-meta-pill">
               <i class="bi bi-shield-check text-gold"></i>
-              Medically reviewed and approved by Dr. Pooja Varshney, MBBS, MD Dermatology. Last reviewed: 04/11/2026
+              Medically reviewed and approved by Dr. Pooja Varshney, MBBS, MD Dermatology.
             </span>
           </div>
         </div>
@@ -558,7 +558,8 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
             <div class="row">
               <div class="col-lg-12">
                 <p class="lead fw-bold text-charcoal dropcap mb-3" style="font-size: 1.15rem; line-height: 1.75;">
-                  Here is a pattern dermatologists see far too often. A cream is picked up at a chemist for dark patches,
+                  Here is a pattern dermatologists see far too often. A cream is picked up at a chemist for dark
+                  patches,
                   pimples or a dull face. Within days the skin looks clearer or brighter. A few weeks later the skin
                   reacts badly when the cream is skipped, so the cream goes back on. Months later the face is red, thin,
                   burning and breaking out in ways it never did before.
@@ -574,14 +575,22 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
                     <i class="bi bi-list-nested text-gold fs-5"></i> In This Article
                   </div>
                   <ul class="toc-grid">
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-tsdf"><span class="toc-badge">01</span> What is topical steroid damaged face?</a></li>
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-why-common"><span class="toc-badge">02</span> Why do so many people end up using these creams?</a></li>
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-backfire"><span class="toc-badge">03</span> Why do these creams work fast and then backfire?</a></li>
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-signs"><span class="toc-badge">04</span> Signs your skin is reacting to a steroid</a></li>
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-fungal"><span class="toc-badge">05</span> Can a steroid cream worsen a fungal infection?</a></li>
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-rebound"><span class="toc-badge">06</span> Why you should not stop overnight</a></li>
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-recovery"><span class="toc-badge">07</span> What recovery looks like under a dermatologist</a></li>
-                    <li><a href="blog/topical-steroid-misuse-face-india#toc-check"><span class="toc-badge">08</span> How to check what you are using &amp; FAQs</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-tsdf"><span class="toc-badge">01</span> What
+                        is topical steroid damaged face?</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-why-common"><span
+                          class="toc-badge">02</span> Why do so many people end up using these creams?</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-backfire"><span class="toc-badge">03</span>
+                        Why do these creams work fast and then backfire?</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-signs"><span class="toc-badge">04</span>
+                        Signs your skin is reacting to a steroid</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-fungal"><span class="toc-badge">05</span>
+                        Can a steroid cream worsen a fungal infection?</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-rebound"><span class="toc-badge">06</span>
+                        Why you should not stop overnight</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-recovery"><span class="toc-badge">07</span>
+                        What recovery looks like under a dermatologist</a></li>
+                    <li><a href="blog/topical-steroid-misuse-face-india#toc-check"><span class="toc-badge">08</span> How
+                        to check what you are using &amp; FAQs</a></li>
                   </ul>
                 </div>
 
@@ -606,21 +615,24 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
                     <div class="metric-card">
                       <div class="metric-icon-wrap"><i class="bi bi-shop"></i></div>
                       <div class="metric-value">63%</div>
-                      <p class="metric-label">of patients in a northern India study got their steroid creams over the counter</p>
+                      <p class="metric-label">of patients in a northern India study got their steroid creams over the
+                        counter</p>
                     </div>
                   </div>
                   <div class="col-md-4">
                     <div class="metric-card">
                       <div class="metric-icon-wrap"><i class="bi bi-question-circle"></i></div>
                       <div class="metric-value">95.8%</div>
-                      <p class="metric-label">of patients in a Uttar Pradesh study did not know what was in their cream</p>
+                      <p class="metric-label">of patients in a Uttar Pradesh study did not know what was in their cream
+                      </p>
                     </div>
                   </div>
                   <div class="col-md-4">
                     <div class="metric-card">
                       <div class="metric-icon-wrap"><i class="bi bi-calendar2-range"></i></div>
                       <div class="metric-value">52.3%</div>
-                      <p class="metric-label">of patients in an Indian dermoscopy study had used steroid creams for over a year</p>
+                      <p class="metric-label">of patients in an Indian dermoscopy study had used steroid creams for over
+                        a year</p>
                     </div>
                   </div>
                 </div>
@@ -651,13 +663,15 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
                 leaflet, and almost none knew what the cream contained.
               </p>
               <p>
-                Strong steroid creams are meant to be sold only on prescription. In practice, they are widely sold across
+                Strong steroid creams are meant to be sold only on prescription. In practice, they are widely sold
+                across
                 India without one.
               </p>
               <p>
                 If you are also dealing with pigmentation that keeps returning after you stop a cream, this guide on
                 <a href="blog/why-does-pigmentation-come-back-after-you-stop-the-cream"
-                  class="text-gold fw-bold text-decoration-underline">why pigmentation comes back after you stop the cream</a>
+                  class="text-gold fw-bold text-decoration-underline">why pigmentation comes back after you stop the
+                  cream</a>
                 looks at that side of the problem.
               </p>
             </div>
@@ -733,7 +747,8 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
             <div id="toc-fungal" class="pt-3">
               <h2 class="lux-section-title">Can a steroid cream make a fungal infection worse?</h2>
               <p>
-                Yes. Indian dermatologists have long warned that steroid combination creams used on fungal rashes can mask
+                Yes. Indian dermatologists have long warned that steroid combination creams used on fungal rashes can
+                mask
                 the infection and let it spread in unusual, harder to treat patterns. A rash that looks better for a few
                 days and then returns larger or stranger is worth getting checked. You can read more about how we
                 approach
@@ -778,7 +793,8 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
                 </div>
                 <div class="question-card">
                   <div class="question-num-circle">4</div>
-                  <div>Treat what the steroid was causing, such as redness, steroid related acne or any infection, with non steroid options.</div>
+                  <div>Treat what the steroid was causing, such as redness, steroid related acne or any infection, with
+                    non steroid options.</div>
                 </div>
                 <div class="question-card">
                   <div class="question-num-circle">5</div>
@@ -797,11 +813,14 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
               <h2 class="lux-section-title">How can you check what you are using?</h2>
               <div class="laser-evidence-card my-3">
                 <ul class="mb-0" style="padding-left: 1.25rem; line-height: 2;">
-                  <li>Keep the box and leaflet of every cream you use on your face. Check the composition printed on it.</li>
-                  <li>Ask a doctor or pharmacist to name each active ingredient in plain words. Clobetasol and betamethasone are among the strong steroids that have been found in creams used this way.</li>
+                  <li>Keep the box and leaflet of every cream you use on your face. Check the composition printed on it.
+                  </li>
+                  <li>Ask a doctor or pharmacist to name each active ingredient in plain words. Clobetasol and
+                    betamethasone are among the strong steroids that have been found in creams used this way.</li>
                   <li>Treat any cream given to you without a prescription as an unknown until it has been checked.</li>
                   <li>Never use a cream that was prescribed to someone else.</li>
-                  <li>A fast, dramatic change within days is a reason to ask what is in the cream, not a reason to relax.</li>
+                  <li>A fast, dramatic change within days is a reason to ask what is in the cream, not a reason to
+                    relax.</li>
                 </ul>
               </div>
 
@@ -812,7 +831,8 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
                   Dermatologist Skin Evaluation
                 </span>
                 <p class="mx-auto mb-4 text-white" style="max-width: 620px; font-size: 1.12rem;">
-                  If you have used any cream on your face for more than a few weeks without a prescription, a proper look at your skin is worth your time.
+                  If you have used any cream on your face for more than a few weeks without a prescription, a proper
+                  look at your skin is worth your time.
                 </p>
                 <a href="book-appointment" class="btn btn-gold-luxury rounded-pill px-4 py-3 fs-6">
                   <i class="bi bi-calendar2-check me-2"></i> Book a Skin Consultation
@@ -838,7 +858,8 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
                   <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
                     data-bs-parent="#faqAccordion">
                     <div class="faq-body-luxury">
-                      Check the composition on the box and ask a doctor or pharmacist to identify each active ingredient.
+                      Check the composition on the box and ask a doctor or pharmacist to identify each active
+                      ingredient.
                       Creams sold as combination products for fairness, pimples or rashes are the ones to question. If
                       you cannot find or understand the composition, take the cream to a dermatologist.
                     </div>
@@ -896,7 +917,8 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
                     data-bs-parent="#faqAccordion">
                     <div class="faq-body-luxury">
                       They can, as a side effect of prolonged use, and some creams are sold on that basis. It is not a
-                      safe way to lighten skin, because the same effect comes with thinning, redness and dependence on the
+                      safe way to lighten skin, because the same effect comes with thinning, redness and dependence on
+                      the
                       cream.
                     </div>
                   </div>
@@ -924,42 +946,7 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
               </div>
             </div>
 
-            <!-- SOURCES -->
-            <div class="citation-list">
-              <h2 class="h6 fw-bold text-uppercase text-charcoal mb-3" style="letter-spacing: 0.5px;">
-                <i class="bi bi-journal-text text-gold me-2"></i>Sources
-              </h2>
-              <ol>
-                <li>
-                  <a href="https://ijdvl.com/dermoscopy-of-topical-steroid-dependent-or-damaged-face-a-cross-sectional-study/"
-                    target="_blank" rel="noopener" class="text-gold text-decoration-underline">Dermoscopy of topical
-                    steroid dependent or damaged face: a cross sectional study, Indian Journal of Dermatology,
-                    Venereology and Leprology</a>
-                </li>
-                <li>
-                  <a href="https://www.cureus.com/articles/450771-topical-steroid-and-fairness-cream-abuse-in-facial-dermatoses-a-cross-sectional-study-at-a-tertiary-care-center-in-western-uttar-pradesh"
-                    target="_blank" rel="noopener" class="text-gold text-decoration-underline">Topical steroid and
-                    fairness cream abuse in facial dermatoses, a cross sectional study at a tertiary care center in
-                    Western Uttar Pradesh, Cureus</a>
-                </li>
-                <li>
-                  <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11723967/"
-                    target="_blank" rel="noopener" class="text-gold text-decoration-underline">A descriptive study of
-                    patients presenting with topical steroid damaged or dependent face to a tertiary care center in
-                    northern India</a>
-                </li>
-                <li>
-                  <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11680711/"
-                    target="_blank" rel="noopener" class="text-gold text-decoration-underline">Clinical and dermoscopic
-                    evaluation of patients with topical steroid damaged faces, Cureus</a>
-                </li>
-                <li>
-                  <a href="https://www.cnn.com/interactive/2021/11/health/skin-lightening-india-health-risks-intl-cmd/"
-                    target="_blank" rel="noopener" class="text-gold text-decoration-underline">India skin whitening:
-                    fairness mania is fuelling a dangerous drug dependence, CNN</a>
-                </li>
-              </ol>
-            </div>
+
 
             <!-- Clinical Note -->
             <div class="mt-4 p-3 rounded-3" style="background-color: #F9EDF1;">
@@ -999,12 +986,17 @@ $page_title = "That Cream Your Chemist Gave You May Be a Steroid: What Topical S
             <div class="sidebar-widget mt-2">
               <h3 class="widget-title">Related Treatments</h3>
               <ul class="related-list">
-                <li><a href="pigmentation-treatment-in-delhi">Pigmentation Treatment Delhi <i class="bi bi-chevron-right"></i></a></li>
-                <li><a href="melasma-treatment-in-delhi">Melasma Treatment Delhi <i class="bi bi-chevron-right"></i></a></li>
+                <li><a href="pigmentation-treatment-in-delhi">Pigmentation Treatment Delhi <i
+                      class="bi bi-chevron-right"></i></a></li>
+                <li><a href="melasma-treatment-in-delhi">Melasma Treatment Delhi <i class="bi bi-chevron-right"></i></a>
+                </li>
                 <li><a href="acne-treatment-in-delhi">Acne Treatment Delhi <i class="bi bi-chevron-right"></i></a></li>
-                <li><a href="fungal-infection-treatment-in-gurgaon">Fungal Infection Treatment <i class="bi bi-chevron-right"></i></a></li>
-                <li><a href="eczema-treatment-in-gurgaon">Eczema &amp; Barrier Care <i class="bi bi-chevron-right"></i></a></li>
-                <li><a href="skin-clinic-in-patel-nagar">Skin Clinic in Patel Nagar <i class="bi bi-chevron-right"></i></a></li>
+                <li><a href="fungal-infection-treatment-in-gurgaon">Fungal Infection Treatment <i
+                      class="bi bi-chevron-right"></i></a></li>
+                <li><a href="eczema-treatment-in-gurgaon">Eczema &amp; Barrier Care <i
+                      class="bi bi-chevron-right"></i></a></li>
+                <li><a href="skin-clinic-in-patel-nagar">Skin Clinic in Patel Nagar <i
+                      class="bi bi-chevron-right"></i></a></li>
               </ul>
             </div>
 
