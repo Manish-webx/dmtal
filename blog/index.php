@@ -182,6 +182,29 @@ $page_title = "Blog | DermaTales";
     <div class="container-xl">
       <div class="row g-5 justify-content-center">
 
+        <!-- Blog Card: PRP Hair Treatment: What Happens Step by Step, Side Effects, Aftercare and Who Should Not Have It -->
+        <div class="col-lg-4 col-md-6 fade-up">
+          <div class="card h-100 blog-card-premium">
+            <div class="blog-card-img-wrap">
+              <img src="blog-thumb/prp-hair-treatment-step-by-step-side-effects-aftercare-dermatales.webp" class="card-img-top"
+                alt="PRP Hair Treatment: What Happens Step by Step, Side Effects, Aftercare and Who Should Not Have It">
+            </div>
+            <div class="card-body p-4 pb-2">
+              <div class="blog-card-meta">
+                <span><i class="bi bi-calendar3"></i> Nov 06, 2026</span>
+                <span><i class="bi bi-person-circle"></i> Dr. Pooja Varshney</span>
+              </div>
+              <h3 class="blog-card-title"><a
+                  href="blog/prp-hair-treatment-procedure-side-effects-aftercare"
+                  class="text-decoration-none text-charcoal">PRP Hair Treatment: What Happens Step by Step, Side Effects, Aftercare and Who Should Not Have It</a></h3>
+              <p class="card-text text-muted">What happens in a PRP hair treatment session step by step, how painful it is, side effects, aftercare dos and don'ts, and who should not have PRP.</p>
+              <a href="blog/prp-hair-treatment-procedure-side-effects-aftercare"
+                class="btn-read-more">Read
+                Article <i class="bi bi-arrow-right-short"></i></a>
+            </div>
+          </div>
+        </div>
+
         <!-- Blog Card: That Cream Your Chemist Gave You May Be a Steroid: What Topical Steroid Misuse Does to Indian Skin -->
         <div class="col-lg-4 col-md-6 fade-up">
           <div class="card h-100 blog-card-premium">
