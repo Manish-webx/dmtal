@@ -53,8 +53,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
           "name": "DermaTales Skin Clinic",
           "url": "https://www.dermatales.com/"
         },
-        "datePublished": "2026-11-06",
-        "dateModified": "2026-11-06",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-02",
         "mainEntityOfPage": "https://www.dermatales.com/blog/prp-hair-treatment-procedure-side-effects-aftercare"
       },
       {
@@ -555,7 +555,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
         <div class="hero-layout-text">
           <h1 class="hero-title-lux">
             PRP Hair Treatment:
-            <span class="text-charcoal-deep italic">What Happens Step by Step, Side Effects, Aftercare and Who Should Not Have It</span>
+            <span class="text-charcoal-deep italic">What Happens Step by Step, Side Effects, Aftercare and Who Should
+              Not Have It</span>
           </h1>
 
           <!-- Editorial Meta Pill Bar -->
@@ -566,7 +567,7 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
             </span>
             <span class="hero-meta-pill">
               <i class="bi bi-shield-check text-gold"></i>
-              Medically reviewed and approved by Dr. Pooja Varshney, MBBS, MD Dermatology. Last reviewed: 06-11-2026
+              Medically reviewed and approved by Dr. Pooja Varshney, MBBS, MD Dermatology. Last reviewed: 02-12-2026
             </span>
           </div>
         </div>
@@ -615,12 +616,18 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                 <i class="bi bi-list-nested text-gold fs-5"></i> In this guide
               </div>
               <ul class="toc-grid">
-                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-steps"><span class="toc-badge">01</span> What happens in a PRP hair session, step by step</a></li>
-                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-pain"><span class="toc-badge">02</span> Is it painful?</a></li>
-                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-prepare"><span class="toc-badge">03</span> How to prepare</a></li>
-                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-side-effects"><span class="toc-badge">04</span> Side effects: what is normal and what is not</a></li>
-                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-aftercare"><span class="toc-badge">05</span> Aftercare: what to do and what to avoid</a></li>
-                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-who-should-not"><span class="toc-badge">06</span> Who should not have PRP</a></li>
+                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-steps"><span
+                      class="toc-badge">01</span> What happens in a PRP hair session, step by step</a></li>
+                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-pain"><span
+                      class="toc-badge">02</span> Is it painful?</a></li>
+                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-prepare"><span
+                      class="toc-badge">03</span> How to prepare</a></li>
+                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-side-effects"><span
+                      class="toc-badge">04</span> Side effects: what is normal and what is not</a></li>
+                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-aftercare"><span
+                      class="toc-badge">05</span> Aftercare: what to do and what to avoid</a></li>
+                <li><a href="blog/prp-hair-treatment-procedure-side-effects-aftercare#toc-who-should-not"><span
+                      class="toc-badge">06</span> Who should not have PRP</a></li>
               </ul>
             </div>
 
@@ -739,7 +746,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
               <h2 class="lux-section-title">Is PRP hair treatment painful?</h2>
               <p>
                 Most people describe it as mild to moderate discomfort, closer to pinching or pressure than pain. Tender
-                spots are more common near the hairline and crown. Cooling, a vibration device or numbing cream can reduce
+                spots are more common near the hairline and crown. Cooling, a vibration device or numbing cream can
+                reduce
                 discomfort, and at DermaTales fine needles are used and cooling or vibration can be added for sensitive
                 patients. Tenderness usually settles within 24 to 48 hours.
               </p>
@@ -752,9 +760,12 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
 
               <div class="laser-evidence-card my-3">
                 <ul class="mb-0" style="padding-left: 1.25rem; line-height: 2;">
-                  <li>Wash your hair the night before or the morning of the session, and do not apply hair products that day</li>
-                  <li>Avoid alcohol and smoking for a few days before and after, since smoking reduces PRP effectiveness</li>
-                  <li>Tell your doctor about any blood thinners, painkillers such as ibuprofen or aspirin, supplements and recent illness or fever</li>
+                  <li>Wash your hair the night before or the morning of the session, and do not apply hair products that
+                    day</li>
+                  <li>Avoid alcohol and smoking for a few days before and after, since smoking reduces PRP effectiveness
+                  </li>
+                  <li>Tell your doctor about any blood thinners, painkillers such as ibuprofen or aspirin, supplements
+                    and recent illness or fever</li>
                   <li>Avoid hair colour or chemical treatments in the week before</li>
                   <li>Eat and drink normally on the day</li>
                 </ul>
@@ -762,7 +773,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
 
               <div class="p-3 my-3 rounded-3" style="background-color: #fcf7ef; border-left: 4px solid #b89965;">
                 <p class="mb-0 text-charcoal">
-                  Clinics differ on how long to avoid anti-inflammatory painkillers before PRP. There is no single agreed
+                  Clinics differ on how long to avoid anti-inflammatory painkillers before PRP. There is no single
+                  agreed
                   schedule for hair loss PRP, so follow your own doctor’s advice.
                 </p>
               </div>
@@ -787,15 +799,18 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
 
               <p>These usually settle within a day or two, and sometimes a few days.</p>
 
-              <div class="p-4 rounded-4 mb-3" style="background-color: #faf6ef; border: 1px solid rgba(184, 153, 101, 0.3);">
+              <div class="p-4 rounded-4 mb-3"
+                style="background-color: #faf6ef; border: 1px solid rgba(184, 153, 101, 0.3);">
                 <p class="mb-0 text-charcoal">
                   <strong>Hair shedding after PRP.</strong> Some people notice a temporary increase in shedding in the
-                  first few weeks. Clinics often describe it as weaker hairs falling out as new growth starts, but formal
+                  first few weeks. Clinics often describe it as weaker hairs falling out as new growth starts, but
+                  formal
                   evidence is limited, so tell your dermatologist if shedding continues or gets worse.
                 </p>
               </div>
 
-              <div class="p-4 rounded-4 mb-4" style="background-color: #fff8f6; border: 1px solid rgba(201, 59, 59, 0.25);">
+              <div class="p-4 rounded-4 mb-4"
+                style="background-color: #fff8f6; border: 1px solid rgba(201, 59, 59, 0.25);">
                 <p class="mb-0 text-charcoal">
                   <i class="bi bi-exclamation-triangle-fill text-danger me-2"></i>
                   <strong>When to call your clinic:</strong> severe or worsening pain, spreading redness or warmth, pus,
@@ -808,7 +823,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
             <!-- SECTION 5: AFTERCARE -->
             <div id="toc-aftercare" class="pt-3">
               <h2 class="lux-section-title">What should you do and avoid after PRP?</h2>
-              <p>Protocols vary slightly between clinics. These are the usual ranges, and your dermatologist’s instructions come first.</p>
+              <p>Protocols vary slightly between clinics. These are the usual ranges, and your dermatologist’s
+                instructions come first.</p>
 
               <div class="comparison-table-card">
                 <div class="table-responsive">
@@ -847,7 +863,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
               </div>
 
               <p>
-                Also avoid anti-inflammatory painkillers unless your doctor says otherwise, and avoid alcohol and smoking
+                Also avoid anti-inflammatory painkillers unless your doctor says otherwise, and avoid alcohol and
+                smoking
                 for a few days.
               </p>
 
@@ -876,11 +893,13 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                     </thead>
                     <tbody>
                       <tr>
-                        <td class="fw-bold text-charcoal">Active infection on the scalp, or a fever or recent illness</td>
+                        <td class="fw-bold text-charcoal">Active infection on the scalp, or a fever or recent illness
+                        </td>
                         <td>Injecting into infected or inflamed skin raises the risk of complications</td>
                       </tr>
                       <tr style="background-color: #faf7f2;">
-                        <td class="fw-bold text-charcoal">Active inflammatory scalp conditions, such as psoriasis at the treatment site</td>
+                        <td class="fw-bold text-charcoal">Active inflammatory scalp conditions, such as psoriasis at the
+                          treatment site</td>
                         <td>These need their own treatment first</td>
                       </tr>
                       <tr>
@@ -929,7 +948,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
               <div class="my-3">
                 <div class="question-card">
                   <div class="question-num-circle">1</div>
-                  <p class="mb-0 fw-semibold text-charcoal">Will a dermatologist confirm my type of hair loss before recommending PRP?</p>
+                  <p class="mb-0 fw-semibold text-charcoal">Will a dermatologist confirm my type of hair loss before
+                    recommending PRP?</p>
                 </div>
                 <div class="question-card">
                   <div class="question-num-circle">2</div>
@@ -941,44 +961,54 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                 </div>
                 <div class="question-card">
                   <div class="question-num-circle">4</div>
-                  <p class="mb-0 fw-semibold text-charcoal">How will you screen me for conditions that make PRP unsuitable?</p>
+                  <p class="mb-0 fw-semibold text-charcoal">How will you screen me for conditions that make PRP
+                    unsuitable?</p>
                 </div>
                 <div class="question-card">
                   <div class="question-num-circle">5</div>
-                  <p class="mb-0 fw-semibold text-charcoal">What else will you treat alongside PRP, such as the cause of my hair loss?</p>
+                  <p class="mb-0 fw-semibold text-charcoal">What else will you treat alongside PRP, such as the cause of
+                    my hair loss?</p>
                 </div>
                 <div class="question-card">
                   <div class="question-num-circle">6</div>
-                  <p class="mb-0 fw-semibold text-charcoal">How will we track progress, for example with photos at each visit?</p>
+                  <p class="mb-0 fw-semibold text-charcoal">How will we track progress, for example with photos at each
+                    visit?</p>
                 </div>
               </div>
 
               <!-- Clinic Locations -->
               <h2 class="lux-section-title mt-4">Where can you get PRP hair treatment in Gurgaon and Delhi?</h2>
-              <p>Every consultation at DermaTales is led by Dr. Pooja Varshney, an MD dermatologist with a Fellowship in Cosmetology.</p>
+              <p>Every consultation at DermaTales is led by Dr. Pooja Varshney, an MD dermatologist with a Fellowship in
+                Cosmetology.</p>
 
               <div class="row g-3 my-3">
                 <div class="col-md-6">
                   <div class="laser-evidence-card">
                     <div class="small fw-bold text-uppercase text-gold mb-1">Gurgaon Clinic</div>
                     <h3 class="h6 fw-bold text-charcoal mb-2">DermaTales Gurgaon</h3>
-                    <p class="small text-muted mb-1"><i class="bi bi-geo-alt-fill text-gold me-1"></i> 694, Sector 31, Gurugram</p>
-                    <p class="small text-muted mb-0"><i class="bi bi-clock text-gold me-1"></i> Monday to Saturday, 11 AM to 8 PM</p>
+                    <p class="small text-muted mb-1"><i class="bi bi-geo-alt-fill text-gold me-1"></i> 694, Sector 31,
+                      Gurugram</p>
+                    <p class="small text-muted mb-0"><i class="bi bi-clock text-gold me-1"></i> Monday to Saturday, 11
+                      AM to 8 PM</p>
                   </div>
                 </div>
                 <div class="col-md-6">
                   <div class="laser-evidence-card">
                     <div class="small fw-bold text-uppercase text-gold mb-1">Delhi Clinic</div>
                     <h3 class="h6 fw-bold text-charcoal mb-2">DermaTales Delhi</h3>
-                    <p class="small text-muted mb-1"><i class="bi bi-geo-alt-fill text-gold me-1"></i> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008, about 3 minutes on foot from Patel Nagar Metro Station</p>
-                    <p class="small text-muted mb-0"><i class="bi bi-clock text-gold me-1"></i> Monday to Saturday, 11 AM to 8 PM</p>
+                    <p class="small text-muted mb-1"><i class="bi bi-geo-alt-fill text-gold me-1"></i> Back Side, 25/4,
+                      Block 25, East Patel Nagar, New Delhi, 110008, about 3 minutes on foot from Patel Nagar Metro
+                      Station</p>
+                    <p class="small text-muted mb-0"><i class="bi bi-clock text-gold me-1"></i> Monday to Saturday, 11
+                      AM to 8 PM</p>
                   </div>
                 </div>
               </div>
 
               <p>
                 The way we approach
-                <a href="hair-prp-treatment-in-gurgaon" class="text-gold fw-bold text-decoration-underline">PRP treatment</a>
+                <a href="hair-prp-treatment-in-gurgaon" class="text-gold fw-bold text-decoration-underline">PRP
+                  treatment</a>
                 is by a proper assessment in the start, so you only start PRP if it suits your hair loss.
               </p>
 
@@ -993,7 +1023,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                   Find Out If PRP Fits Your Type of Hair Loss
                 </h3>
                 <p class="text-white-50 mx-auto mb-4" style="max-width: 620px;">
-                  Consult Dr. Pooja Varshney in Gurgaon or East Patel Nagar, Delhi for a proper hair and scalp diagnosis before starting PRP.
+                  Consult Dr. Pooja Varshney in Gurgaon or East Patel Nagar, Delhi for a proper hair and scalp diagnosis
+                  before starting PRP.
                 </p>
                 <a href="book-appointment" class="btn btn-gold-luxury rounded-pill px-4 py-3 fs-6">
                   <i class="bi bi-calendar2-check me-2"></i> Book a Hair Consultation
@@ -1019,7 +1050,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                   <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
                     data-bs-parent="#faqAccordion">
                     <div class="faq-body-luxury">
-                      About 30 ml of your blood is drawn, spun in a centrifuge to concentrate the platelets, and injected
+                      About 30 ml of your blood is drawn, spun in a centrifuge to concentrate the platelets, and
+                      injected
                       into the scalp at the level of the hair follicles. The session takes about 45 minutes. There is no
                       cutting or stitching, and most people resume normal routines the same day.
                     </div>
@@ -1039,7 +1071,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                     data-bs-parent="#faqAccordion">
                     <div class="faq-body-luxury">
                       Most people describe it as mild to moderate discomfort, like pinching or pressure, rather than
-                      pain. Cooling, a vibration device or numbing cream can reduce it. Tenderness usually settles within
+                      pain. Cooling, a vibration device or numbing cream can reduce it. Tenderness usually settles
+                      within
                       24 to 48 hours.
                     </div>
                   </div>
@@ -1095,7 +1128,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                   <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
                     data-bs-parent="#faqAccordion">
                     <div class="faq-body-luxury">
-                      Avoid washing hair for the first day, touching or scratching the scalp, hot showers, saunas, direct
+                      Avoid washing hair for the first day, touching or scratching the scalp, hot showers, saunas,
+                      direct
                       sun and strenuous exercise for 2 to 3 days, and hair colour or chemical treatments for 1 to 2
                       weeks. Avoid alcohol, smoking and anti-inflammatory painkillers unless your doctor advises
                       otherwise.
@@ -1115,7 +1149,8 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
                   <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
                     data-bs-parent="#faqAccordion">
                     <div class="faq-body-luxury">
-                      Some people notice temporary shedding in the first few weeks, which clinics often explain as weaker
+                      Some people notice temporary shedding in the first few weeks, which clinics often explain as
+                      weaker
                       hairs being replaced by new growth. Evidence is limited, so tell your dermatologist if shedding
                       continues or gets worse, because the cause of your hair loss may need reassessing.
                     </div>
@@ -1259,11 +1294,14 @@ $page_title = "PRP Hair Treatment: What Happens Step by Step, Side Effects, Afte
             <div class="sidebar-widget mt-2">
               <h3 class="widget-title">Hair &amp; Scalp Treatments</h3>
               <ul class="related-list">
-                <li><a href="hair-prp-treatment-in-gurgaon">PRP Hair Treatment Gurgaon <i class="bi bi-chevron-right"></i></a></li>
-                <li><a href="prp-hair-treatment-in-patel-nagar-delhi">PRP Hair Treatment Delhi <i class="bi bi-chevron-right"></i></a></li>
+                <li><a href="hair-prp-treatment-in-gurgaon">PRP Hair Treatment Gurgaon <i
+                      class="bi bi-chevron-right"></i></a></li>
+                <li><a href="prp-hair-treatment-in-patel-nagar-delhi">PRP Hair Treatment Delhi <i
+                      class="bi bi-chevron-right"></i></a></li>
                 <li><a href="gfc-therapy-in-gurgaon">GFC Hair Therapy <i class="bi bi-chevron-right"></i></a></li>
                 <li><a href="hair-doctor-in-gurgaon">Hair Doctor Gurgaon <i class="bi bi-chevron-right"></i></a></li>
-                <li><a href="best-hair-fall-doctor-in-delhi-patel-nagar">Hair Fall Doctor Delhi <i class="bi bi-chevron-right"></i></a></li>
+                <li><a href="best-hair-fall-doctor-in-delhi-patel-nagar">Hair Fall Doctor Delhi <i
+                      class="bi bi-chevron-right"></i></a></li>
                 <li><a href="skin-clinic-in-gurgaon">Skin Clinic Gurgaon <i class="bi bi-chevron-right"></i></a></li>
               </ul>
             </div>
