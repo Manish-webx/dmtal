@@ -182,6 +182,30 @@ $page_title = "Blog | DermaTales";
     <div class="container-xl">
       <div class="row g-5 justify-content-center">
 
+        <!-- Blog Card: Acne Treatment Cost in Gurgaon and Delhi (2026) -->
+        <div class="col-lg-4 col-md-6 fade-up">
+          <div class="card h-100 blog-card-premium">
+            <div class="blog-card-img-wrap">
+              <img src="blog-thumb/Acne-Treatment-Costs-in-Gurgaon-Delhi.webp"
+                class="card-img-top"
+                alt="Acne Treatment Cost in Gurgaon and Delhi (2026): Price List, What Each Treatment Costs and How Long It Takes">
+            </div>
+            <div class="card-body p-4 pb-2">
+              <div class="blog-card-meta">
+                <span><i class="bi bi-calendar3"></i> Nov 05, 2026</span>
+                <span><i class="bi bi-person-circle"></i> Dr. Pooja Varshney</span>
+              </div>
+              <h3 class="blog-card-title"><a href="blog/acne-treatment-cost-gurgaon-delhi"
+                  class="text-decoration-none text-charcoal">Acne Treatment Cost in Gurgaon and Delhi (2026): Price
+                  List, What Each Treatment Costs and How Long It Takes</a></h3>
+              <p class="card-text text-muted">Acne treatment price list for Gurgaon and Delhi: consultation, peels,
+                laser and isotretinoin costs, total cost by severity, and how long each treatment takes.</p>
+              <a href="blog/acne-treatment-cost-gurgaon-delhi" class="btn-read-more">Read
+                Article <i class="bi bi-arrow-right-short"></i></a>
+            </div>
+          </div>
+        </div>
+
         <!-- Blog Card: PRP Hair Treatment: What Happens Step by Step, Side Effects, Aftercare and Who Should Not Have It -->
         <div class="col-lg-4 col-md-6 fade-up">
           <div class="card h-100 blog-card-premium">
