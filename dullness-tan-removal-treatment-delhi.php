@@ -338,6 +338,425 @@
       font-size: 0.86rem;
       font-weight: 500;
     }
+
+    /* Refined Page Hero Design */
+    .dhi-hero {
+      padding: 52px 0 54px;
+    }
+
+    .hero-eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 50px;
+      background: rgba(196, 155, 102, 0.16);
+      border: 1px solid rgba(196, 155, 102, 0.42);
+      color: #F3D9B1;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .dhi-hero .hero-copy-measure {
+      max-width: 100% !important;
+      width: 100%;
+      color: rgba(255, 255, 255, 0.82) !important;
+      font-size: 1.05rem;
+      line-height: 1.65;
+    }
+
+    .hero-call-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1.5px solid rgba(255, 255, 255, 0.38);
+      color: #ffffff !important;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      backdrop-filter: blur(8px);
+      transition: all 0.25s ease;
+    }
+
+    .hero-call-pill:hover {
+      background: #ffffff;
+      color: #1B2A4A !important;
+      border-color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .hero-wa-circle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #ffffff !important;
+      font-size: 1.2rem;
+      text-decoration: none;
+      box-shadow: 0 6px 16px rgba(37, 211, 102, 0.32);
+      transition: all 0.25s ease;
+    }
+
+    .hero-wa-circle:hover {
+      background: #1EBE57;
+      transform: translateY(-1px);
+    }
+
+    /* Full-width Horizontal Stage / Option Cards */
+    .dhi-stage-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+
+    .dhi-stage-card {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      gap: 1.25rem;
+      padding: 1.4rem 1.5rem 1.4rem 1.65rem;
+      background: linear-gradient(135deg, #ffffff 0%, #faf6f2 100%);
+      border: 1px solid #ebdcd5;
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(27, 42, 74, 0.04);
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .dhi-stage-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, #1B2A4A 0%, #b89965 100%);
+    }
+
+    .dhi-stage-card:hover {
+      transform: translateY(-2px);
+      border-color: #d8c2a8;
+      box-shadow: 0 12px 28px rgba(27, 42, 74, 0.08);
+    }
+
+    .dhi-stage-num {
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #1B2A4A;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.1;
+      box-shadow: 0 6px 14px rgba(27, 42, 74, 0.16);
+    }
+
+    .dhi-stage-num span {
+      font-size: 0.56rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #e4c89b;
+      margin-bottom: 1px;
+    }
+
+    .dhi-stage-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .dhi-stage-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .dhi-stage-header h3 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #1B2A4A;
+    }
+
+    .dhi-stage-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #8f6f3e;
+      background: rgba(184, 153, 101, 0.14);
+      border: 1px solid rgba(184, 153, 101, 0.28);
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .dhi-stage-body p {
+      font-size: 0.94rem;
+      line-height: 1.68;
+      color: #4A5568;
+      margin-bottom: 0.6rem;
+    }
+
+    .dhi-stage-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 575.98px) {
+      .dhi-stage-card {
+        flex-direction: column;
+        gap: 0.85rem;
+        padding: 1.2rem 1.15rem 1.2rem 1.35rem;
+      }
+    }
+
+    /* Stacked Guidance / Safety Cards */
+    .dhi-recovery-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .dhi-recovery-card {
+      border-radius: 16px;
+      border: 1px solid #ebdcd5;
+      background: #ffffff;
+      padding: 1.5rem 1.65rem;
+      box-shadow: 0 8px 24px rgba(27, 42, 74, 0.04);
+    }
+
+    .dhi-recovery-card--warm {
+      background: linear-gradient(135deg, #faf6f2 0%, #ffffff 100%);
+      border-color: #e4d2be;
+    }
+
+    .dhi-recovery-head {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.1rem;
+      border-bottom: 1px solid rgba(27, 42, 74, 0.08);
+    }
+
+    .dhi-recovery-icon {
+      flex-shrink: 0;
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: #1B2A4A;
+      color: #e4c89b;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+    }
+
+    .dhi-recovery-card--warm .dhi-recovery-icon {
+      background: #b89965;
+      color: #ffffff;
+    }
+
+    .dhi-recovery-head h2 {
+      margin: 0;
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: #1B2A4A;
+    }
+
+    .dhi-recovery-sub {
+      margin: 0.15rem 0 0;
+      font-size: 0.84rem;
+      color: #64748b;
+    }
+
+    .dhi-recovery-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      padding: 0.65rem 0.85rem;
+      border-radius: 10px;
+      background: rgba(250, 246, 242, 0.7);
+      border: 1px solid rgba(235, 220, 213, 0.75);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: #334155;
+      height: 100%;
+    }
+
+    .dhi-recovery-item i {
+      color: #b89965;
+      font-size: 1rem;
+      margin-top: 0.1rem;
+      flex-shrink: 0;
+    }
+
+    .dhi-recovery-note {
+      margin-top: 1.1rem;
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      background: rgba(184, 153, 101, 0.12);
+      border-left: 3px solid #b89965;
+      font-size: 0.86rem;
+      color: #475569;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+    }
+
+    .dhi-recovery-note i {
+      color: #8f6f3e;
+      margin-top: 0.15rem;
+      flex-shrink: 0;
+    }
+
+    /* High-Contrast Book Consultation CTA Card */
+    .dhi-cta-banner {
+      position: relative;
+      padding: 2.5rem 2.25rem;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #172542 0%, #22355c 60%, #1b2a4a 100%);
+      border: 1px solid rgba(228, 200, 155, 0.28);
+      box-shadow: 0 20px 44px rgba(20, 32, 58, 0.22);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .dhi-cta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.95rem;
+      border-radius: 999px;
+      background: rgba(228, 200, 155, 0.14);
+      border: 1px solid rgba(228, 200, 155, 0.32);
+      color: #f0d8a8;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .dhi-cta-info-box {
+      max-width: 720px;
+      margin: 0 auto 1.35rem;
+      padding: 1.25rem 1.4rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(228, 200, 155, 0.28);
+      backdrop-filter: blur(8px);
+      text-align: left;
+    }
+
+    .dhi-cta-clinic-title {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: #f0d8a8;
+      margin-bottom: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .dhi-cta-meta-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .dhi-cta-meta-item i {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: rgba(228, 200, 155, 0.15);
+      color: #f0d8a8;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      margin-top: 2px;
+    }
+
+    .dhi-cta-meta-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #d8c298;
+      margin-bottom: 1px;
+    }
+
+    .dhi-cta-link {
+      color: #f3dcaf !important;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+
+    .dhi-cta-link:hover {
+      color: #ffffff !important;
+    }
+
+    .dhi-btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.85rem;
+      border-radius: 999px;
+      background: #25D366;
+      border: 1px solid #25D366;
+      color: #ffffff !important;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.28);
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .dhi-btn-whatsapp:hover {
+      background: #1ebe57;
+      border-color: #1ebe57;
+      transform: translateY(-1px);
+      box-shadow: 0 12px 26px rgba(37, 211, 102, 0.36);
+    }
+
+    @media (max-width: 575.98px) {
+      .dhi-recovery-card {
+        padding: 1.25rem 1.15rem;
+      }
+
+      .dhi-cta-banner {
+        padding: 1.85rem 1.25rem;
+      }
+    }
   </style>
 </head>
 
@@ -348,7 +767,7 @@
   <?php include 'mobile-menu.php'; ?>
 
   <!-- ===================== SERVICE HERO ===================== -->
-  <section class="service-hero">
+  <section class="service-hero dhi-hero">
     <div class="service-hero-overlay"></div>
     <div class="container-xl position-relative z-index-2">
       <nav class="breadcrumb-lux">
@@ -360,19 +779,24 @@
       </nav>
       <div class="hero-layout">
         <div class="hero-layout-text">
+          <span class="hero-eyebrow-pill">
+            <i class="bi bi-geo-alt-fill"></i>
+            DermaTales &bull; East Patel Nagar, New Delhi
+          </span>
           <h1 class="hero-title-lux">Dullness &amp; Tan Removal Treatment <span class="text-charcoal-deep italic">in Delhi</span></h1>
-          <p class="section-lead text-white-50" style="max-width: 700px;">
+          <p class="section-lead hero-copy-measure mb-4">
             Sun exposure, pollution, dehydration and the accumulation of dead skin cells can make your skin appear dull, uneven and tanned. At DermaTales, Patel Nagar, Delhi, dullness and tan removal treatments are tailored according to your skin type and the underlying cause of discoloration. A dermatologist may recommend chemical peels, skin exfoliation treatments, laser-based procedures or a personalised skincare routine to help improve skin clarity, texture and overall radiance.
           </p>
-          <p class="text-white-50 small mt-2" style="max-width: 700px;">
-            If your skin looks darker, tired or less radiant than its natural tone and you're searching for tan removal or dullness treatment in Delhi, professional skin assessment can help identify the right approach rather than relying on harsh scrubs or unverified brightening products.
-          </p>
-          <div class="mt-4 d-flex flex-wrap gap-3">
+          <div class="d-flex flex-wrap align-items-center gap-3">
             <a href="book-appointment" class="btn btn-gold rounded-pill px-4 py-2 text-uppercase fw-bold shadow-sm">
               <i class="bi bi-calendar-check me-2"></i> Book Consultation
             </a>
-            <a href="tel:+918700530623" class="btn btn-outline-light rounded-pill px-4 py-2 fw-bold">
-              <i class="bi bi-telephone-fill me-2"></i> +91 87005 30623
+            <a href="tel:+918700530623" class="hero-call-pill">
+              <i class="bi bi-telephone-fill"></i> +91 87005 30623
+            </a>
+            <a href="https://wa.me/918700530623" class="hero-wa-circle" target="_blank" rel="noopener"
+              aria-label="Chat on WhatsApp">
+              <i class="bi bi-whatsapp"></i>
             </a>
           </div>
         </div>
@@ -389,6 +813,13 @@
         <!-- Main Content Column -->
         <div class="col-lg-9 order-lg-1 content-area">
 
+          <!-- Overview Intro -->
+          <div class="mb-4 pb-2 fade-up">
+            <p class="mb-0">
+              If your skin looks darker, tired or less radiant than its natural tone and you're searching for tan removal or dullness treatment in Delhi, professional skin assessment can help identify the right approach rather than relying on harsh scrubs or unverified brightening products.
+            </p>
+          </div>
+
           <!-- Section 1: What Causes Skin Dullness and Sun Tan? -->
           <div class="fade-up">
             <div class="row align-items-center g-4">
@@ -404,7 +835,7 @@
               <div class="col-md-5">
                 <div class="service-thumb-wrap">
                   <img src="images/Facial-Tanning-Dull-Face.webp" alt="Dullness and Tan Removal Treatment in Delhi at DermaTales"
-                    class="img-fluid rounded-4 shadow-sm">
+                    class="img-fluid w-100 rounded-4 shadow-sm" style="display: block; object-fit: cover;">
                 </div>
               </div>
             </div>
@@ -461,7 +892,7 @@
           </div>
 
           <!-- Section 2: What Is Dullness and Tan Removal Treatment? -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">What Is Dullness and Tan Removal Treatment?</h2>
             <p>
               Dullness and tan removal treatment involves dermatological approaches that help improve the appearance of sun-induced tanning, uneven skin tone, surface dullness and rough texture.
@@ -495,90 +926,116 @@
           </div>
 
           <!-- Section 3: Treatments for Dull Skin and Sun Tan in Delhi -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">Treatments for Dull Skin and Sun Tan in Delhi</h2>
             <p>
               The right treatment depends on whether the concern is superficial tanning, pigmentation, dryness, rough texture or a combination of these conditions.
             </p>
 
-            <!-- Treatment 1 -->
-            <div class="mechanism-step-card my-3">
-              <h3 class="h5 fw-bold text-charcoal mb-2">1. Chemical Peel for Tan and Dull Skin</h3>
-              <p class="small text-muted mb-2">
-                Chemical peels help exfoliate the outer layers of the skin using medically selected chemical agents. They may help improve superficial tanning, uneven skin tone, mild pigmentation and dullness by promoting controlled exfoliation.
-              </p>
-              <p class="small text-muted mb-2">
-                Depending on the skin concern, the dermatologist may recommend glycolic acid, lactic acid, mandelic acid or another suitable peel formulation.
-              </p>
-              <p class="fw-semibold text-charcoal small mb-1">Chemical peels may be suitable for:</p>
-              <ul class="candidate-list small mb-2">
-                <li><i class="bi bi-check2 text-gold"></i> Superficial sun tan</li>
-                <li><i class="bi bi-check2 text-gold"></i> Dull skin</li>
-                <li><i class="bi bi-check2 text-gold"></i> Mild uneven pigmentation</li>
-                <li><i class="bi bi-check2 text-gold"></i> Rough skin texture</li>
-                <li><i class="bi bi-check2 text-gold"></i> Certain types of post-inflammatory pigmentation</li>
-              </ul>
-              <p class="small text-muted mb-2">
-                The type and strength of peel are selected according to the skin's condition and sensitivity. Patients with melanin-rich skin require careful treatment selection and aftercare to reduce the risk of irritation or post-inflammatory pigmentation.
-              </p>
-              <p class="small mb-0">
-                You can explore <a href="best-chemical-peel-treatment-in-delhi" class="text-gold fw-bold text-decoration-underline">chemical peel treatment in Delhi at DermaTales</a> for more information about dermatologist-supervised peels for tanning, pigmentation and dullness.
-              </p>
-            </div>
+            <div class="dhi-stage-list">
+              <!-- Treatment 1 -->
+              <div class="dhi-stage-card">
+                <div class="dhi-stage-num"><span>Option</span>01</div>
+                <div class="dhi-stage-body">
+                  <div class="dhi-stage-header">
+                    <h3>Chemical Peel for Tan and Dull Skin</h3>
+                    <span class="dhi-stage-badge"><i class="bi bi-dot"></i>Controlled Exfoliation</span>
+                  </div>
+                  <p>
+                    Chemical peels help exfoliate the outer layers of the skin using medically selected chemical agents. They may help improve superficial tanning, uneven skin tone, mild pigmentation and dullness by promoting controlled exfoliation.
+                  </p>
+                  <p>
+                    Depending on the skin concern, the dermatologist may recommend glycolic acid, lactic acid, mandelic acid or another suitable peel formulation.
+                  </p>
+                  <p class="fw-semibold text-charcoal small mb-2">Chemical peels may be suitable for:</p>
+                  <ul class="candidate-list small mb-2">
+                    <li><i class="bi bi-check2 text-gold"></i> Superficial sun tan</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Dull skin</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Mild uneven pigmentation</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Rough skin texture</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Certain types of post-inflammatory pigmentation</li>
+                  </ul>
+                  <p>
+                    The type and strength of peel are selected according to the skin's condition and sensitivity. Patients with melanin-rich skin require careful treatment selection and aftercare to reduce the risk of irritation or post-inflammatory pigmentation.
+                  </p>
+                  <p>
+                    You can explore <a href="best-chemical-peel-treatment-in-delhi" class="text-gold fw-bold text-decoration-underline">chemical peel treatment in Delhi at DermaTales</a> for more information about dermatologist-supervised peels for tanning, pigmentation and dullness.
+                  </p>
+                </div>
+              </div>
 
-            <!-- Treatment 2 -->
-            <div class="mechanism-step-card my-3">
-              <h3 class="h5 fw-bold text-charcoal mb-2">2. Laser Treatment for Uneven Skin Tone and Tan-Related Pigmentation</h3>
-              <p class="small text-muted mb-2">
-                Laser treatments may be considered for selected cases of pigmentation, sun spots and uneven skin tone. Depending on the type and depth of pigmentation, a dermatologist may recommend a suitable laser-based treatment.
-              </p>
-              <p class="small text-muted mb-2">
-                Laser treatment is not necessary for every tan or dull skin concern. A skin assessment is important because different pigmentation conditions respond differently to laser treatment, and inappropriate treatment may worsen pigmentation in some skin types.
-              </p>
-              <p class="small text-muted mb-2">
-                At DermaTales, laser-based treatments are selected according to the pigmentation concern, skin type and treatment goals.
-              </p>
-              <p class="small mb-0">
-                For pigmentation-related concerns, you can also explore <a href="q-switch-laser-treatment-in-delhi" class="text-gold fw-bold text-decoration-underline">Q-Switch laser treatment in Delhi</a>, which may be considered for selected pigmentation conditions after assessment.
-              </p>
-            </div>
+              <!-- Treatment 2 -->
+              <div class="dhi-stage-card">
+                <div class="dhi-stage-num"><span>Option</span>02</div>
+                <div class="dhi-stage-body">
+                  <div class="dhi-stage-header">
+                    <h3>Laser Treatment for Uneven Skin Tone and Tan-Related Pigmentation</h3>
+                    <span class="dhi-stage-badge"><i class="bi bi-dot"></i>Targeted Toning</span>
+                  </div>
+                  <p>
+                    Laser treatments may be considered for selected cases of pigmentation, sun spots and uneven skin tone. Depending on the type and depth of pigmentation, a dermatologist may recommend a suitable laser-based treatment.
+                  </p>
+                  <p>
+                    Laser treatment is not necessary for every tan or dull skin concern. A skin assessment is important because different pigmentation conditions respond differently to laser treatment, and inappropriate treatment may worsen pigmentation in some skin types.
+                  </p>
+                  <p>
+                    At DermaTales, laser-based treatments are selected according to the pigmentation concern, skin type and treatment goals.
+                  </p>
+                  <p>
+                    For pigmentation-related concerns, you can also explore <a href="q-switch-laser-treatment-in-delhi" class="text-gold fw-bold text-decoration-underline">Q-Switch laser treatment in Delhi</a>, which may be considered for selected pigmentation conditions after assessment.
+                  </p>
+                </div>
+              </div>
 
-            <!-- Treatment 3 -->
-            <div class="mechanism-step-card my-3">
-              <h3 class="h5 fw-bold text-charcoal mb-2">3. Skin Brightening and Hydration Treatments</h3>
-              <p class="small text-muted mb-2">
-                When dullness is associated with dehydration, roughness or reduced skin radiance, treatments focused on hydration and skin quality may be considered.
-              </p>
-              <p class="small text-muted mb-2">
-                Depending on the skin assessment, a dermatologist may recommend a hydrating medi-facial or other suitable skin-rejuvenation treatment to support skin hydration, texture and radiance.
-              </p>
-              <p class="small text-muted mb-0">
-                These treatments are not intended to change your natural skin colour but may help improve the appearance of tired, dehydrated or dull skin.
-              </p>
-            </div>
+              <!-- Treatment 3 -->
+              <div class="dhi-stage-card">
+                <div class="dhi-stage-num"><span>Option</span>03</div>
+                <div class="dhi-stage-body">
+                  <div class="dhi-stage-header">
+                    <h3>Skin Brightening and Hydration Treatments</h3>
+                    <span class="dhi-stage-badge"><i class="bi bi-dot"></i>Barrier &amp; Glow</span>
+                  </div>
+                  <p>
+                    When dullness is associated with dehydration, roughness or reduced skin radiance, treatments focused on hydration and skin quality may be considered.
+                  </p>
+                  <p>
+                    Depending on the skin assessment, a dermatologist may recommend a hydrating medi-facial or other suitable skin-rejuvenation treatment to support skin hydration, texture and radiance.
+                  </p>
+                  <p>
+                    These treatments are not intended to change your natural skin colour but may help improve the appearance of tired, dehydrated or dull skin.
+                  </p>
+                </div>
+              </div>
 
-            <!-- Treatment 4 -->
-            <div class="mechanism-step-card my-3">
-              <h3 class="h5 fw-bold text-charcoal mb-2">4. Personalised Skincare for Tan Prevention and Skin Clarity</h3>
-              <p class="small text-muted mb-2">
-                Professional treatments alone may not prevent tanning from returning if the skin continues to receive excessive sun exposure.
-              </p>
-              <p class="fw-semibold text-charcoal small mb-1">A dermatologist may recommend a skincare routine that includes:</p>
-              <ul class="candidate-list small mb-2">
-                <li><i class="bi bi-check2 text-gold"></i> Broad-spectrum sunscreen.</li>
-                <li><i class="bi bi-check2 text-gold"></i> Appropriate moisturiser.</li>
-                <li><i class="bi bi-check2 text-gold"></i> Gentle cleanser.</li>
-                <li><i class="bi bi-check2 text-gold"></i> Skin-specific ingredients for pigmentation or uneven tone, when appropriate.</li>
-                <li><i class="bi bi-check2 text-gold"></i> Avoidance of harsh scrubs and irritating home remedies.</li>
-              </ul>
-              <p class="small text-muted mb-0">
-                Consistent sunscreen use is particularly important for preventing further sun-induced pigmentation and maintaining improvements after treatment.
-              </p>
+              <!-- Treatment 4 -->
+              <div class="dhi-stage-card">
+                <div class="dhi-stage-num"><span>Option</span>04</div>
+                <div class="dhi-stage-body">
+                  <div class="dhi-stage-header">
+                    <h3>Personalised Skincare for Tan Prevention and Skin Clarity</h3>
+                    <span class="dhi-stage-badge"><i class="bi bi-dot"></i>Daily Maintenance</span>
+                  </div>
+                  <p>
+                    Professional treatments alone may not prevent tanning from returning if the skin continues to receive excessive sun exposure.
+                  </p>
+                  <p class="fw-semibold text-charcoal small mb-2">A dermatologist may recommend a skincare routine that includes:</p>
+                  <ul class="candidate-list small mb-2">
+                    <li><i class="bi bi-check2 text-gold"></i> Broad-spectrum sunscreen.</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Appropriate moisturiser.</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Gentle cleanser.</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Skin-specific ingredients for pigmentation or uneven tone, when appropriate.</li>
+                    <li><i class="bi bi-check2 text-gold"></i> Avoidance of harsh scrubs and irritating home remedies.</li>
+                  </ul>
+                  <p>
+                    Consistent sunscreen use is particularly important for preventing further sun-induced pigmentation and maintaining improvements after treatment.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
 
           <!-- Section 4: How Does Tan Removal Treatment Work? -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">How Does Tan Removal Treatment Work?</h2>
             <p>
               Tan removal treatment is selected according to the skin's condition rather than using a single procedure for every patient.
@@ -609,7 +1066,7 @@
           </div>
 
           <!-- Section 5: Candidacy & Sessions -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">Who Is Suitable for Dullness and Tan Removal Treatment?</h2>
             <p>
               Dullness and tan removal treatments may be considered for individuals experiencing superficial tanning, uneven skin tone, rough texture or skin that appears tired and less radiant.
@@ -634,7 +1091,7 @@
           </div>
 
           <!-- Section 6: Sessions, Indian Skin Safety & Fairness Clarity -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">How Many Sessions Are Needed for Tan Removal?</h2>
             <p>
               The number of sessions depends on the depth of tanning, skin type, treatment selected and the extent of uneven pigmentation.
@@ -682,47 +1139,68 @@
               No treatment can guarantee complete tan removal or permanently prevent tanning. Skin tone and pigmentation may change again with sun exposure and other factors.
             </p>
 
-            <div class="row g-4 mt-4">
-              <div class="col-md-6">
-                <div class="p-4 rounded-4 h-100 bg-white border" style="border-color: #ebdcd5 !important;">
-                  <h2 class="h4 fw-bold text-charcoal mb-3">Is Tan Removal Treatment Safe for Indian Skin?</h2>
-                  <p class="small text-muted mb-2">
-                    Tan removal treatments can be performed safely in suitable patients when the procedure is selected and performed appropriately. However, Indian and other melanin-rich skin types may be more prone to post-inflammatory hyperpigmentation following irritation, burns or aggressive exfoliation.
-                  </p>
-                  <p class="fw-semibold text-charcoal small mb-1">Treatment safety depends on:</p>
-                  <ul class="candidate-list small mb-2">
-                    <li><i class="bi bi-check2 text-gold"></i> Correct diagnosis of the skin concern.</li>
-                    <li><i class="bi bi-check2 text-gold"></i> Selecting an appropriate procedure.</li>
-                    <li><i class="bi bi-check2 text-gold"></i> Using suitable treatment settings or peel strength.</li>
-                    <li><i class="bi bi-check2 text-gold"></i> Avoiding excessive exfoliation.</li>
-                    <li><i class="bi bi-check2 text-gold"></i> Following post-treatment care.</li>
-                    <li><i class="bi bi-check2 text-gold"></i> Protecting the skin from UV exposure.</li>
-                  </ul>
-                  <p class="small text-muted mb-0">
-                    At DermaTales, treatment planning is based on skin assessment and the concern being treated rather than using the same procedure for every patient.
-                  </p>
+            <div class="dhi-recovery-stack">
+              <div class="dhi-recovery-card">
+                <div class="dhi-recovery-head">
+                  <span class="dhi-recovery-icon"><i class="bi bi-shield-check"></i></span>
+                  <div>
+                    <h2>Is Tan Removal Treatment Safe for Indian Skin?</h2>
+                    <p class="dhi-recovery-sub">Treatment safety depends on careful assessment for melanin-rich skin</p>
+                  </div>
+                </div>
+                <p class="small text-muted mb-3">
+                  Tan removal treatments can be performed safely in suitable patients when the procedure is selected and performed appropriately. However, Indian and other melanin-rich skin types may be more prone to post-inflammatory hyperpigmentation following irritation, burns or aggressive exfoliation.
+                </p>
+                <p class="fw-semibold text-charcoal small mb-2">Treatment safety depends on:</p>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="dhi-recovery-item"><i class="bi bi-check2-circle"></i><span>Correct diagnosis of the skin concern.</span></div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="dhi-recovery-item"><i class="bi bi-check2-circle"></i><span>Selecting an appropriate procedure.</span></div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="dhi-recovery-item"><i class="bi bi-check2-circle"></i><span>Using suitable treatment settings or peel strength.</span></div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="dhi-recovery-item"><i class="bi bi-check2-circle"></i><span>Avoiding excessive exfoliation.</span></div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="dhi-recovery-item"><i class="bi bi-check2-circle"></i><span>Following post-treatment care.</span></div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="dhi-recovery-item"><i class="bi bi-check2-circle"></i><span>Protecting the skin from UV exposure.</span></div>
+                  </div>
+                </div>
+                <div class="dhi-recovery-note">
+                  <i class="bi bi-info-circle-fill"></i>
+                  <span>At DermaTales, treatment planning is based on skin assessment and the concern being treated rather than using the same procedure for every patient.</span>
                 </div>
               </div>
 
-              <div class="col-md-6">
-                <div class="p-4 rounded-4 h-100" style="background: #FAF6F2; border: 1px solid #ebdcd5;">
-                  <h2 class="h4 fw-bold text-charcoal mb-3">Can Tan Removal Treatment Make Skin Fairer?</h2>
-                  <p class="small text-muted mb-2">
-                    Tan removal treatment is intended to address excess pigmentation caused by sun exposure and improve uneven skin tone, not change your natural skin colour.
-                  </p>
-                  <p class="small text-muted mb-2">
-                    If your skin has become darker due to tanning, treatment may help your skin return closer to its untanned baseline over time. The degree of improvement depends on the extent of tanning, pigmentation depth, skin type and treatment response.
-                  </p>
-                  <p class="small text-muted mb-0">
-                    Healthy skin is not defined by fairness. The objective of dermatological treatment is to improve skin health, clarity and evenness while maintaining your natural complexion.
-                  </p>
+              <div class="dhi-recovery-card dhi-recovery-card--warm">
+                <div class="dhi-recovery-head">
+                  <span class="dhi-recovery-icon"><i class="bi bi-brightness-high"></i></span>
+                  <div>
+                    <h2>Can Tan Removal Treatment Make Skin Fairer?</h2>
+                    <p class="dhi-recovery-sub">Focuses on restoring clarity and untanned baseline rather than changing natural skin colour</p>
+                  </div>
                 </div>
+                <p class="small text-muted mb-2">
+                  Tan removal treatment is intended to address excess pigmentation caused by sun exposure and improve uneven skin tone, not change your natural skin colour.
+                </p>
+                <p class="small text-muted mb-2">
+                  If your skin has become darker due to tanning, treatment may help your skin return closer to its untanned baseline over time. The degree of improvement depends on the extent of tanning, pigmentation depth, skin type and treatment response.
+                </p>
+                <p class="small text-muted mb-0">
+                  Healthy skin is not defined by fairness. The objective of dermatological treatment is to improve skin health, clarity and evenness while maintaining your natural complexion.
+                </p>
               </div>
             </div>
           </div>
 
           <!-- Section 7: Why Choose DermaTales -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">Why Choose DermaTales for Tan Removal Treatment in Delhi?</h2>
 
             <div class="row g-4 my-2">
@@ -777,7 +1255,7 @@
           </div>
 
           <!-- Section 8: Near Me / Local Areas -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">Dullness and Tan Removal Treatment Near Me in Patel Nagar, Delhi</h2>
             <p>
               If you are searching for tan removal near me, dull skin treatment near me or de-tan treatment in Delhi, DermaTales in East Patel Nagar offers dermatologist-led consultation for tanning, uneven skin tone and dullness.
@@ -802,39 +1280,69 @@
           </div>
 
           <!-- Section 9: Book Consultation CTA -->
-          <div class="mt-5 fade-up">
-            <div class="cta-banner-lux">
+          <div class="mt-4 fade-up">
+            <div class="dhi-cta-banner">
+              <div class="dhi-cta-badge">
+                <i class="bi bi-geo-alt-fill"></i> DermaTales &bull; Patel Nagar, New Delhi
+              </div>
               <h3 class="h3 fw-bold text-white mb-3">Book Your Dullness &amp; Tan Removal Consultation in Delhi</h3>
-              <p class="text-white mb-4" style="max-width: 700px; margin: 0 auto; opacity: 0.95;">
+              <p class="text-white mb-4" style="max-width: 700px; margin: 0 auto; opacity: 0.92; line-height: 1.7;">
                 If your skin looks dull, tanned or uneven and regular skincare is not helping, a dermatologist can assess the cause and recommend a suitable treatment. At DermaTales, Patel Nagar, Delhi, Dr. Pooja Varshney provides personalised dermatological care for skin concerns including tanning, dullness and pigmentation.
               </p>
 
-              <div class="p-4 rounded-4 mx-auto mb-4 text-start" style="max-width: 620px; background: rgba(255,255,255,0.08); border: 1px solid rgba(196, 155, 102, 0.35);">
-                <p class="fw-bold text-gold mb-2">DermaTales – Skin &amp; Hair Clinic, East Patel Nagar, New Delhi</p>
-                <div class="clinic-address-text">
-                  <p class="mb-1"><strong>Address:</strong> Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</p>
-                  <p class="mb-1"><strong>Consultation:</strong> By appointment</p>
-                  <p class="mb-0"><strong>Phone:</strong> <a href="tel:+918700530623" class="text-white text-decoration-underline">+91 87005 30623</a></p>
+              <div class="dhi-cta-info-box">
+                <div class="dhi-cta-clinic-title">
+                  <i class="bi bi-hospital"></i>
+                  <span>DermaTales – Skin &amp; Hair Clinic, East Patel Nagar, New Delhi</span>
+                </div>
+                <div class="row g-3">
+                  <div class="col-md-5">
+                    <div class="dhi-cta-meta-item">
+                      <i class="bi bi-geo-alt"></i>
+                      <div>
+                        <span class="dhi-cta-meta-label">Address</span>
+                        <span>Back Side, 25/4, Block 25, East Patel Nagar, New Delhi, 110008</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-3">
+                    <div class="dhi-cta-meta-item">
+                      <i class="bi bi-calendar2-check"></i>
+                      <div>
+                        <span class="dhi-cta-meta-label">Consultation</span>
+                        <span>By appointment</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="dhi-cta-meta-item">
+                      <i class="bi bi-telephone"></i>
+                      <div>
+                        <span class="dhi-cta-meta-label">Phone</span>
+                        <a href="tel:+918700530623" class="text-white text-decoration-underline fw-semibold">+91 87005 30623</a>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
 
-              <p class="small text-white-50 mb-4">
-                <a href="skin-clinic-in-patel-nagar" class="text-gold text-decoration-underline fw-semibold">Visit the DermaTales Patel Nagar clinic page</a> to find clinic and consultation information.
+              <p class="small mb-4" style="color: rgba(255, 255, 255, 0.85);">
+                <a href="skin-clinic-in-patel-nagar" class="dhi-cta-link">Visit the DermaTales Patel Nagar clinic page</a> to find clinic and consultation information.
               </p>
 
-              <div class="d-flex flex-wrap justify-content-center gap-3">
+              <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
                 <a href="book-appointment" class="btn btn-gold rounded-pill px-5 py-3 text-uppercase fw-bold shadow-lg">
                   <i class="bi bi-calendar-check me-2"></i> Book Appointment
                 </a>
-                <a href="https://wa.me/918700530623" class="btn btn-outline-light rounded-pill px-4 py-3 fw-bold">
-                  <i class="bi bi-whatsapp me-2"></i> WhatsApp Clinic
+                <a href="https://wa.me/918700530623" class="dhi-btn-whatsapp">
+                  <i class="bi bi-whatsapp"></i> WhatsApp Clinic
                 </a>
               </div>
             </div>
           </div>
 
           <!-- Section 10: Frequently Asked Questions -->
-          <div class="mt-5 fade-up">
+          <div class="mt-4 fade-up">
             <h2 class="lux-section-title">Frequently Asked Questions About Dullness and Tan Removal</h2>
             <div class="accordion accordion-flush mt-4" id="tanRemovalDelhiFAQ">
 
